@@ -1,0 +1,1951 @@
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+      name:  <unnamed>
+       log:  C:\Users\jsemprini\OneDrive - Des Moines University\6-Student-Research\Su26-Elective\i-Khushi\1-HPV-Cervix\c-results\regsub.log
+  log type:  text
+ opened on:  25 Sep 2026, 12:04:09
+
+. 
+. foreach y in $outcomes {
+  2.     foreach x in $tx {
+  3.                 foreach s in nhw college highinc_50k married insured usualdoc costbarrier checkup_1yr {
+  4. 
+.         qui reghdfe `y' i.`x'##i.`s' i.($controls) [pw=wt_final], ///
+>             vce(cluster _state) ///
+>             absorb(_state period2  agey)
+  5. 
+.         * Treatment association within each age category
+.         margins `s', dydx(`x')
+  6. 
+.         * Joint test that treatment association varies by age category
+.         testparm i.`x'#i.`s'
+  7.     }
+  8. }
+  9. }
+
+Average marginal effects                                Number of obs = 56,955
+Model VCE: Robust
+
+Expression: Linear prediction, predict()
+dy/dx wrt:  1.hpv_ever
+
+------------------------------------------------------------------------------
+             |            Delta-method
+             |      dy/dx   std. err.      z    P>|z|     [95% conf. interval]
+-------------+----------------------------------------------------------------
+0.hpv_ever   |  (base outcome)
+-------------+----------------------------------------------------------------
+1.hpv_ever   |
+         nhw |
+          0  |   .0907714   .0116527     7.79   0.000     .0679324    .1136103
+          1  |   .1060383   .0156643     6.77   0.000     .0753369    .1367397
+------------------------------------------------------------------------------
+Note: dy/dx for factor levels is the discrete change from the base level.
+
+ ( 1)  1.hpv_ever#1.nhw = 0
+
+       F(  1,    30) =    0.86
+            Prob > F =    0.3619
+
+Average marginal effects                                Number of obs = 56,955
+Model VCE: Robust
+
+Expression: Linear prediction, predict()
+dy/dx wrt:  1.hpv_ever
+
+------------------------------------------------------------------------------
+             |            Delta-method
+             |      dy/dx   std. err.      z    P>|z|     [95% conf. interval]
+-------------+----------------------------------------------------------------
+0.hpv_ever   |  (base outcome)
+-------------+----------------------------------------------------------------
+1.hpv_ever   |
+     college |
+          0  |    .112729   .0144278     7.81   0.000     .0844511    .1410069
+          1  |   .0923142   .0137117     6.73   0.000     .0654398    .1191886
+------------------------------------------------------------------------------
+Note: dy/dx for factor levels is the discrete change from the base level.
+
+ ( 1)  1.hpv_ever#1.college = 0
+
+       F(  1,    30) =    1.22
+            Prob > F =    0.2781
+
+Average marginal effects                                Number of obs = 56,955
+Model VCE: Robust
+
+Expression: Linear prediction, predict()
+dy/dx wrt:  1.hpv_ever
+
+------------------------------------------------------------------------------
+             |            Delta-method
+             |      dy/dx   std. err.      z    P>|z|     [95% conf. interval]
+-------------+----------------------------------------------------------------
+0.hpv_ever   |  (base outcome)
+-------------+----------------------------------------------------------------
+1.hpv_ever   |
+ highinc_50k |
+          0  |   .1025197   .0120723     8.49   0.000     .0788583     .126181
+          1  |   .0924052    .013227     6.99   0.000     .0664808    .1183296
+------------------------------------------------------------------------------
+Note: dy/dx for factor levels is the discrete change from the base level.
+
+ ( 1)  1.hpv_ever#1.highinc_50k = 0
+
+       F(  1,    30) =    0.72
+            Prob > F =    0.4040
+
+Average marginal effects                                Number of obs = 56,955
+Model VCE: Robust
+
+Expression: Linear prediction, predict()
+dy/dx wrt:  1.hpv_ever
+
+------------------------------------------------------------------------------
+             |            Delta-method
+             |      dy/dx   std. err.      z    P>|z|     [95% conf. interval]
+-------------+----------------------------------------------------------------
+0.hpv_ever   |  (base outcome)
+-------------+----------------------------------------------------------------
+1.hpv_ever   |
+     married |
+          0  |   .1113333   .0124726     8.93   0.000     .0868876    .1357791
+          1  |   .0829167   .0140094     5.92   0.000     .0554587    .1103747
+------------------------------------------------------------------------------
+Note: dy/dx for factor levels is the discrete change from the base level.
+
+ ( 1)  1.hpv_ever#1.married = 0
+
+       F(  1,    30) =    3.96
+            Prob > F =    0.0556
+
+Average marginal effects                                Number of obs = 56,955
+Model VCE: Robust
+
+Expression: Linear prediction, predict()
+dy/dx wrt:  1.hpv_ever
+
+------------------------------------------------------------------------------
+             |            Delta-method
+             |      dy/dx   std. err.      z    P>|z|     [95% conf. interval]
+-------------+----------------------------------------------------------------
+0.hpv_ever   |  (base outcome)
+-------------+----------------------------------------------------------------
+1.hpv_ever   |
+     insured |
+         No  |   .0876822   .0138729     6.32   0.000     .0604919    .1148726
+        Yes  |   .1001877   .0123333     8.12   0.000     .0760148    .1243606
+------------------------------------------------------------------------------
+Note: dy/dx for factor levels is the discrete change from the base level.
+
+ ( 1)  1.hpv_ever#1.insured = 0
+
+       F(  1,    30) =    0.47
+            Prob > F =    0.4987
+
+Average marginal effects                                Number of obs = 56,955
+Model VCE: Robust
+
+Expression: Linear prediction, predict()
+dy/dx wrt:  1.hpv_ever
+
+------------------------------------------------------------------------------
+             |            Delta-method
+             |      dy/dx   std. err.      z    P>|z|     [95% conf. interval]
+-------------+----------------------------------------------------------------
+0.hpv_ever   |  (base outcome)
+-------------+----------------------------------------------------------------
+1.hpv_ever   |
+    usualdoc |
+         No  |   .0730009   .0145598     5.01   0.000     .0444642    .1015376
+        Yes  |   .1063322   .0141373     7.52   0.000     .0786235    .1340409
+------------------------------------------------------------------------------
+Note: dy/dx for factor levels is the discrete change from the base level.
+
+ ( 1)  1.hpv_ever#1.usualdoc = 0
+
+       F(  1,    30) =    2.21
+            Prob > F =    0.1473
+
+Average marginal effects                                Number of obs = 56,955
+Model VCE: Robust
+
+Expression: Linear prediction, predict()
+dy/dx wrt:  1.hpv_ever
+
+------------------------------------------------------------------------------
+             |            Delta-method
+             |      dy/dx   std. err.      z    P>|z|     [95% conf. interval]
+-------------+----------------------------------------------------------------
+0.hpv_ever   |  (base outcome)
+-------------+----------------------------------------------------------------
+1.hpv_ever   |
+ costbarrier |
+         No  |   .0979155   .0111437     8.79   0.000     .0760742    .1197568
+        Yes  |   .1004821   .0174815     5.75   0.000      .066219    .1347453
+------------------------------------------------------------------------------
+Note: dy/dx for factor levels is the discrete change from the base level.
+
+ ( 1)  1.hpv_ever#1.costbarrier = 0
+
+       F(  1,    30) =    0.03
+            Prob > F =    0.8677
+
+Average marginal effects                                Number of obs = 56,955
+Model VCE: Robust
+
+Expression: Linear prediction, predict()
+dy/dx wrt:  1.hpv_ever
+
+------------------------------------------------------------------------------
+             |            Delta-method
+             |      dy/dx   std. err.      z    P>|z|     [95% conf. interval]
+-------------+----------------------------------------------------------------
+0.hpv_ever   |  (base outcome)
+-------------+----------------------------------------------------------------
+1.hpv_ever   |
+ checkup_1yr |
+         No  |   .0920365   .0179458     5.13   0.000     .0568633    .1272097
+        Yes  |   .1009945   .0097463    10.36   0.000     .0818921     .120097
+------------------------------------------------------------------------------
+Note: dy/dx for factor levels is the discrete change from the base level.
+
+ ( 1)  1.hpv_ever#1.checkup_1yr = 0
+
+       F(  1,    30) =    0.42
+            Prob > F =    0.5227
+
+Average marginal effects                                Number of obs = 56,955
+Model VCE: Robust
+
+Expression: Linear prediction, predict()
+dy/dx wrt:  1.hpv_complete
+
+---------------------------------------------------------------------------------
+                |            Delta-method
+                |      dy/dx   std. err.      z    P>|z|     [95% conf. interval]
+----------------+----------------------------------------------------------------
+0.hpv_complete  |  (base outcome)
+----------------+----------------------------------------------------------------
+1.hpv_complete  |
+            nhw |
+             0  |   .0790121   .0225372     3.51   0.000       .03484    .1231842
+             1  |   .0926079   .0121619     7.61   0.000     .0687709    .1164449
+---------------------------------------------------------------------------------
+Note: dy/dx for factor levels is the discrete change from the base level.
+
+ ( 1)  1.hpv_complete#1.nhw = 0
+
+       F(  1,    30) =    0.35
+            Prob > F =    0.5593
+
+Average marginal effects                                Number of obs = 56,955
+Model VCE: Robust
+
+Expression: Linear prediction, predict()
+dy/dx wrt:  1.hpv_complete
+
+---------------------------------------------------------------------------------
+                |            Delta-method
+                |      dy/dx   std. err.      z    P>|z|     [95% conf. interval]
+----------------+----------------------------------------------------------------
+0.hpv_complete  |  (base outcome)
+----------------+----------------------------------------------------------------
+1.hpv_complete  |
+        college |
+             0  |   .0755661   .0500028     1.51   0.131    -.0224376    .1735697
+             1  |    .090325    .010198     8.86   0.000     .0703373    .1103127
+---------------------------------------------------------------------------------
+Note: dy/dx for factor levels is the discrete change from the base level.
+
+ ( 1)  1.hpv_complete#1.college = 0
+
+       F(  1,    30) =    0.08
+            Prob > F =    0.7760
+
+Average marginal effects                                Number of obs = 56,955
+Model VCE: Robust
+
+Expression: Linear prediction, predict()
+dy/dx wrt:  1.hpv_complete
+
+---------------------------------------------------------------------------------
+                |            Delta-method
+                |      dy/dx   std. err.      z    P>|z|     [95% conf. interval]
+----------------+----------------------------------------------------------------
+0.hpv_complete  |  (base outcome)
+----------------+----------------------------------------------------------------
+1.hpv_complete  |
+    highinc_50k |
+             0  |   .0879972   .0198972     4.42   0.000     .0489994    .1269949
+             1  |   .0863927   .0085658    10.09   0.000      .069604    .1031814
+---------------------------------------------------------------------------------
+Note: dy/dx for factor levels is the discrete change from the base level.
+
+ ( 1)  1.hpv_complete#1.highinc_50k = 0
+
+       F(  1,    30) =    0.01
+            Prob > F =    0.9277
+
+Average marginal effects                                Number of obs = 56,955
+Model VCE: Robust
+
+Expression: Linear prediction, predict()
+dy/dx wrt:  1.hpv_complete
+
+---------------------------------------------------------------------------------
+                |            Delta-method
+                |      dy/dx   std. err.      z    P>|z|     [95% conf. interval]
+----------------+----------------------------------------------------------------
+0.hpv_complete  |  (base outcome)
+----------------+----------------------------------------------------------------
+1.hpv_complete  |
+        married |
+             0  |   .0992835   .0168193     5.90   0.000     .0663183    .1322488
+             1  |   .0698076   .0123736     5.64   0.000     .0455558    .0940594
+---------------------------------------------------------------------------------
+Note: dy/dx for factor levels is the discrete change from the base level.
+
+ ( 1)  1.hpv_complete#1.married = 0
+
+       F(  1,    30) =    3.39
+            Prob > F =    0.0753
+
+Average marginal effects                                Number of obs = 56,955
+Model VCE: Robust
+
+Expression: Linear prediction, predict()
+dy/dx wrt:  1.hpv_complete
+
+---------------------------------------------------------------------------------
+                |            Delta-method
+                |      dy/dx   std. err.      z    P>|z|     [95% conf. interval]
+----------------+----------------------------------------------------------------
+0.hpv_complete  |  (base outcome)
+----------------+----------------------------------------------------------------
+1.hpv_complete  |
+        insured |
+            No  |   .1210347   .0191549     6.32   0.000     .0834919    .1585776
+           Yes  |   .0834723   .0135439     6.16   0.000     .0569266    .1100179
+---------------------------------------------------------------------------------
+Note: dy/dx for factor levels is the discrete change from the base level.
+
+ ( 1)  1.hpv_complete#1.insured = 0
+
+       F(  1,    30) =    4.09
+            Prob > F =    0.0520
+
+Average marginal effects                                Number of obs = 56,955
+Model VCE: Robust
+
+Expression: Linear prediction, predict()
+dy/dx wrt:  1.hpv_complete
+
+---------------------------------------------------------------------------------
+                |            Delta-method
+                |      dy/dx   std. err.      z    P>|z|     [95% conf. interval]
+----------------+----------------------------------------------------------------
+0.hpv_complete  |  (base outcome)
+----------------+----------------------------------------------------------------
+1.hpv_complete  |
+       usualdoc |
+            No  |   .0693879   .0368649     1.88   0.060    -.0028659    .1416417
+           Yes  |   .0919191   .0133048     6.91   0.000     .0658422     .117996
+---------------------------------------------------------------------------------
+Note: dy/dx for factor levels is the discrete change from the base level.
+
+ ( 1)  1.hpv_complete#1.usualdoc = 0
+
+       F(  1,    30) =    0.32
+            Prob > F =    0.5764
+
+Average marginal effects                                Number of obs = 56,955
+Model VCE: Robust
+
+Expression: Linear prediction, predict()
+dy/dx wrt:  1.hpv_complete
+
+---------------------------------------------------------------------------------
+                |            Delta-method
+                |      dy/dx   std. err.      z    P>|z|     [95% conf. interval]
+----------------+----------------------------------------------------------------
+0.hpv_complete  |  (base outcome)
+----------------+----------------------------------------------------------------
+1.hpv_complete  |
+    costbarrier |
+            No  |   .0813913    .016068     5.07   0.000     .0498987    .1128839
+           Yes  |   .1163539   .0181646     6.41   0.000      .080752    .1519558
+---------------------------------------------------------------------------------
+Note: dy/dx for factor levels is the discrete change from the base level.
+
+ ( 1)  1.hpv_complete#1.costbarrier = 0
+
+       F(  1,    30) =    1.74
+            Prob > F =    0.1968
+
+Average marginal effects                                Number of obs = 56,955
+Model VCE: Robust
+
+Expression: Linear prediction, predict()
+dy/dx wrt:  1.hpv_complete
+
+---------------------------------------------------------------------------------
+                |            Delta-method
+                |      dy/dx   std. err.      z    P>|z|     [95% conf. interval]
+----------------+----------------------------------------------------------------
+0.hpv_complete  |  (base outcome)
+----------------+----------------------------------------------------------------
+1.hpv_complete  |
+    checkup_1yr |
+            No  |   .0944587   .0159535     5.92   0.000     .0631903     .125727
+           Yes  |   .0846988   .0148129     5.72   0.000      .055666    .1137315
+---------------------------------------------------------------------------------
+Note: dy/dx for factor levels is the discrete change from the base level.
+
+ ( 1)  1.hpv_complete#1.checkup_1yr = 0
+
+       F(  1,    30) =    0.32
+            Prob > F =    0.5753
+
+Average marginal effects                                Number of obs = 56,919
+Model VCE: Robust
+
+Expression: Linear prediction, predict()
+dy/dx wrt:  1.hpv_ever
+
+------------------------------------------------------------------------------
+             |            Delta-method
+             |      dy/dx   std. err.      z    P>|z|     [95% conf. interval]
+-------------+----------------------------------------------------------------
+0.hpv_ever   |  (base outcome)
+-------------+----------------------------------------------------------------
+1.hpv_ever   |
+         nhw |
+          0  |   .0714861   .0124776     5.73   0.000     .0470304    .0959417
+          1  |   .1113125   .0146748     7.59   0.000     .0825504    .1400747
+------------------------------------------------------------------------------
+Note: dy/dx for factor levels is the discrete change from the base level.
+
+ ( 1)  1.hpv_ever#1.nhw = 0
+
+       F(  1,    30) =    3.98
+            Prob > F =    0.0551
+
+Average marginal effects                                Number of obs = 56,919
+Model VCE: Robust
+
+Expression: Linear prediction, predict()
+dy/dx wrt:  1.hpv_ever
+
+------------------------------------------------------------------------------
+             |            Delta-method
+             |      dy/dx   std. err.      z    P>|z|     [95% conf. interval]
+-------------+----------------------------------------------------------------
+0.hpv_ever   |  (base outcome)
+-------------+----------------------------------------------------------------
+1.hpv_ever   |
+     college |
+          0  |   .1029884   .0141908     7.26   0.000     .0751749    .1308018
+          1  |   .0864791   .0150317     5.75   0.000     .0570175    .1159407
+------------------------------------------------------------------------------
+Note: dy/dx for factor levels is the discrete change from the base level.
+
+ ( 1)  1.hpv_ever#1.college = 0
+
+       F(  1,    30) =    0.40
+            Prob > F =    0.5296
+
+Average marginal effects                                Number of obs = 56,919
+Model VCE: Robust
+
+Expression: Linear prediction, predict()
+dy/dx wrt:  1.hpv_ever
+
+------------------------------------------------------------------------------
+             |            Delta-method
+             |      dy/dx   std. err.      z    P>|z|     [95% conf. interval]
+-------------+----------------------------------------------------------------
+0.hpv_ever   |  (base outcome)
+-------------+----------------------------------------------------------------
+1.hpv_ever   |
+ highinc_50k |
+          0  |   .1077547    .009735    11.07   0.000     .0886744     .126835
+          1  |   .0675591   .0153432     4.40   0.000      .037487    .0976312
+------------------------------------------------------------------------------
+Note: dy/dx for factor levels is the discrete change from the base level.
+
+ ( 1)  1.hpv_ever#1.highinc_50k = 0
+
+       F(  1,    30) =    5.42
+            Prob > F =    0.0268
+
+Average marginal effects                                Number of obs = 56,919
+Model VCE: Robust
+
+Expression: Linear prediction, predict()
+dy/dx wrt:  1.hpv_ever
+
+------------------------------------------------------------------------------
+             |            Delta-method
+             |      dy/dx   std. err.      z    P>|z|     [95% conf. interval]
+-------------+----------------------------------------------------------------
+0.hpv_ever   |  (base outcome)
+-------------+----------------------------------------------------------------
+1.hpv_ever   |
+     married |
+          0  |   .1052316    .011075     9.50   0.000     .0835251    .1269382
+          1  |   .0748441   .0152628     4.90   0.000     .0449295    .1047588
+------------------------------------------------------------------------------
+Note: dy/dx for factor levels is the discrete change from the base level.
+
+ ( 1)  1.hpv_ever#1.married = 0
+
+       F(  1,    30) =    2.47
+            Prob > F =    0.1268
+
+Average marginal effects                                Number of obs = 56,919
+Model VCE: Robust
+
+Expression: Linear prediction, predict()
+dy/dx wrt:  1.hpv_ever
+
+------------------------------------------------------------------------------
+             |            Delta-method
+             |      dy/dx   std. err.      z    P>|z|     [95% conf. interval]
+-------------+----------------------------------------------------------------
+0.hpv_ever   |  (base outcome)
+-------------+----------------------------------------------------------------
+1.hpv_ever   |
+     insured |
+         No  |   .1202054   .0118064    10.18   0.000     .0970653    .1433455
+        Yes  |   .0866208    .010774     8.04   0.000     .0655041    .1077374
+------------------------------------------------------------------------------
+Note: dy/dx for factor levels is the discrete change from the base level.
+
+ ( 1)  1.hpv_ever#1.insured = 0
+
+       F(  1,    30) =    4.16
+            Prob > F =    0.0502
+
+Average marginal effects                                Number of obs = 56,919
+Model VCE: Robust
+
+Expression: Linear prediction, predict()
+dy/dx wrt:  1.hpv_ever
+
+------------------------------------------------------------------------------
+             |            Delta-method
+             |      dy/dx   std. err.      z    P>|z|     [95% conf. interval]
+-------------+----------------------------------------------------------------
+0.hpv_ever   |  (base outcome)
+-------------+----------------------------------------------------------------
+1.hpv_ever   |
+    usualdoc |
+         No  |    .099303   .0224855     4.42   0.000     .0552323    .1433737
+        Yes  |   .0889419   .0152729     5.82   0.000     .0590077    .1188762
+------------------------------------------------------------------------------
+Note: dy/dx for factor levels is the discrete change from the base level.
+
+ ( 1)  1.hpv_ever#1.usualdoc = 0
+
+       F(  1,    30) =    0.09
+            Prob > F =    0.7673
+
+Average marginal effects                                Number of obs = 56,919
+Model VCE: Robust
+
+Expression: Linear prediction, predict()
+dy/dx wrt:  1.hpv_ever
+
+------------------------------------------------------------------------------
+             |            Delta-method
+             |      dy/dx   std. err.      z    P>|z|     [95% conf. interval]
+-------------+----------------------------------------------------------------
+0.hpv_ever   |  (base outcome)
+-------------+----------------------------------------------------------------
+1.hpv_ever   |
+ costbarrier |
+         No  |    .087174   .0094714     9.20   0.000     .0686105    .1057376
+        Yes  |   .1093341   .0157755     6.93   0.000     .0784147    .1402535
+------------------------------------------------------------------------------
+Note: dy/dx for factor levels is the discrete change from the base level.
+
+ ( 1)  1.hpv_ever#1.costbarrier = 0
+
+       F(  1,    30) =    2.09
+            Prob > F =    0.1584
+
+Average marginal effects                                Number of obs = 56,919
+Model VCE: Robust
+
+Expression: Linear prediction, predict()
+dy/dx wrt:  1.hpv_ever
+
+------------------------------------------------------------------------------
+             |            Delta-method
+             |      dy/dx   std. err.      z    P>|z|     [95% conf. interval]
+-------------+----------------------------------------------------------------
+0.hpv_ever   |  (base outcome)
+-------------+----------------------------------------------------------------
+1.hpv_ever   |
+ checkup_1yr |
+         No  |   .1292394   .0142594     9.06   0.000     .1012915    .1571874
+        Yes  |   .0760382   .0087405     8.70   0.000     .0589071    .0931694
+------------------------------------------------------------------------------
+Note: dy/dx for factor levels is the discrete change from the base level.
+
+ ( 1)  1.hpv_ever#1.checkup_1yr = 0
+
+       F(  1,    30) =   16.84
+            Prob > F =    0.0003
+
+Average marginal effects                                Number of obs = 56,919
+Model VCE: Robust
+
+Expression: Linear prediction, predict()
+dy/dx wrt:  1.hpv_complete
+
+---------------------------------------------------------------------------------
+                |            Delta-method
+                |      dy/dx   std. err.      z    P>|z|     [95% conf. interval]
+----------------+----------------------------------------------------------------
+0.hpv_complete  |  (base outcome)
+----------------+----------------------------------------------------------------
+1.hpv_complete  |
+            nhw |
+             0  |   .0487997   .0231561     2.11   0.035     .0034146    .0941848
+             1  |   .1080379   .0107977    10.01   0.000     .0868747     .129201
+---------------------------------------------------------------------------------
+Note: dy/dx for factor levels is the discrete change from the base level.
+
+ ( 1)  1.hpv_complete#1.nhw = 0
+
+       F(  1,    30) =    5.44
+            Prob > F =    0.0266
+
+Average marginal effects                                Number of obs = 56,919
+Model VCE: Robust
+
+Expression: Linear prediction, predict()
+dy/dx wrt:  1.hpv_complete
+
+---------------------------------------------------------------------------------
+                |            Delta-method
+                |      dy/dx   std. err.      z    P>|z|     [95% conf. interval]
+----------------+----------------------------------------------------------------
+0.hpv_complete  |  (base outcome)
+----------------+----------------------------------------------------------------
+1.hpv_complete  |
+        college |
+             0  |   .0695964   .0654377     1.06   0.288    -.0586591    .1978519
+             1  |   .0887053   .0109303     8.12   0.000     .0672822    .1101283
+---------------------------------------------------------------------------------
+Note: dy/dx for factor levels is the discrete change from the base level.
+
+ ( 1)  1.hpv_complete#1.college = 0
+
+       F(  1,    30) =    0.07
+            Prob > F =    0.7904
+
+Average marginal effects                                Number of obs = 56,919
+Model VCE: Robust
+
+Expression: Linear prediction, predict()
+dy/dx wrt:  1.hpv_complete
+
+---------------------------------------------------------------------------------
+                |            Delta-method
+                |      dy/dx   std. err.      z    P>|z|     [95% conf. interval]
+----------------+----------------------------------------------------------------
+0.hpv_complete  |  (base outcome)
+----------------+----------------------------------------------------------------
+1.hpv_complete  |
+    highinc_50k |
+             0  |   .0977363   .0206376     4.74   0.000     .0572874    .1381853
+             1  |   .0696126   .0090465     7.69   0.000     .0518817    .0873435
+---------------------------------------------------------------------------------
+Note: dy/dx for factor levels is the discrete change from the base level.
+
+ ( 1)  1.hpv_complete#1.highinc_50k = 0
+
+       F(  1,    30) =    1.78
+            Prob > F =    0.1924
+
+Average marginal effects                                Number of obs = 56,919
+Model VCE: Robust
+
+Expression: Linear prediction, predict()
+dy/dx wrt:  1.hpv_complete
+
+---------------------------------------------------------------------------------
+                |            Delta-method
+                |      dy/dx   std. err.      z    P>|z|     [95% conf. interval]
+----------------+----------------------------------------------------------------
+0.hpv_complete  |  (base outcome)
+----------------+----------------------------------------------------------------
+1.hpv_complete  |
+        married |
+             0  |   .0967161   .0190369     5.08   0.000     .0594044    .1340278
+             1  |   .0673479   .0148166     4.55   0.000     .0383079     .096388
+---------------------------------------------------------------------------------
+Note: dy/dx for factor levels is the discrete change from the base level.
+
+ ( 1)  1.hpv_complete#1.married = 0
+
+       F(  1,    30) =    1.36
+            Prob > F =    0.2521
+
+Average marginal effects                                Number of obs = 56,919
+Model VCE: Robust
+
+Expression: Linear prediction, predict()
+dy/dx wrt:  1.hpv_complete
+
+---------------------------------------------------------------------------------
+                |            Delta-method
+                |      dy/dx   std. err.      z    P>|z|     [95% conf. interval]
+----------------+----------------------------------------------------------------
+0.hpv_complete  |  (base outcome)
+----------------+----------------------------------------------------------------
+1.hpv_complete  |
+        insured |
+            No  |   .1762239   .0189124     9.32   0.000     .1391564    .2132915
+           Yes  |   .0744766   .0122033     6.10   0.000     .0505585    .0983946
+---------------------------------------------------------------------------------
+Note: dy/dx for factor levels is the discrete change from the base level.
+
+ ( 1)  1.hpv_complete#1.insured = 0
+
+       F(  1,    30) =   35.77
+            Prob > F =    0.0000
+
+Average marginal effects                                Number of obs = 56,919
+Model VCE: Robust
+
+Expression: Linear prediction, predict()
+dy/dx wrt:  1.hpv_complete
+
+---------------------------------------------------------------------------------
+                |            Delta-method
+                |      dy/dx   std. err.      z    P>|z|     [95% conf. interval]
+----------------+----------------------------------------------------------------
+0.hpv_complete  |  (base outcome)
+----------------+----------------------------------------------------------------
+1.hpv_complete  |
+       usualdoc |
+            No  |   .0811639   .0570231     1.42   0.155    -.0305994    .1929272
+           Yes  |   .0856598   .0138117     6.20   0.000     .0585894    .1127301
+---------------------------------------------------------------------------------
+Note: dy/dx for factor levels is the discrete change from the base level.
+
+ ( 1)  1.hpv_complete#1.usualdoc = 0
+
+       F(  1,    30) =    0.00
+            Prob > F =    0.9445
+
+Average marginal effects                                Number of obs = 56,919
+Model VCE: Robust
+
+Expression: Linear prediction, predict()
+dy/dx wrt:  1.hpv_complete
+
+---------------------------------------------------------------------------------
+                |            Delta-method
+                |      dy/dx   std. err.      z    P>|z|     [95% conf. interval]
+----------------+----------------------------------------------------------------
+0.hpv_complete  |  (base outcome)
+----------------+----------------------------------------------------------------
+1.hpv_complete  |
+    costbarrier |
+            No  |   .0748919   .0151928     4.93   0.000     .0451146    .1046691
+           Yes  |   .1336227    .022821     5.86   0.000     .0888943    .1783511
+---------------------------------------------------------------------------------
+Note: dy/dx for factor levels is the discrete change from the base level.
+
+ ( 1)  1.hpv_complete#1.costbarrier = 0
+
+       F(  1,    30) =    3.69
+            Prob > F =    0.0643
+
+Average marginal effects                                Number of obs = 56,919
+Model VCE: Robust
+
+Expression: Linear prediction, predict()
+dy/dx wrt:  1.hpv_complete
+
+---------------------------------------------------------------------------------
+                |            Delta-method
+                |      dy/dx   std. err.      z    P>|z|     [95% conf. interval]
+----------------+----------------------------------------------------------------
+0.hpv_complete  |  (base outcome)
+----------------+----------------------------------------------------------------
+1.hpv_complete  |
+    checkup_1yr |
+            No  |    .145855   .0158803     9.18   0.000     .1147301    .1769799
+           Yes  |   .0630572    .015417     4.09   0.000     .0328404     .093274
+---------------------------------------------------------------------------------
+Note: dy/dx for factor levels is the discrete change from the base level.
+
+ ( 1)  1.hpv_complete#1.checkup_1yr = 0
+
+       F(  1,    30) =   16.03
+            Prob > F =    0.0004
+
+Average marginal effects                                Number of obs = 31,139
+Model VCE: Robust
+
+Expression: Linear prediction, predict()
+dy/dx wrt:  1.hpv_ever
+
+------------------------------------------------------------------------------
+             |            Delta-method
+             |      dy/dx   std. err.      z    P>|z|     [95% conf. interval]
+-------------+----------------------------------------------------------------
+0.hpv_ever   |  (base outcome)
+-------------+----------------------------------------------------------------
+1.hpv_ever   |
+         nhw |
+          0  |   .1873669   .0276129     6.79   0.000     .1332465    .2414872
+          1  |   .1889283   .0123395    15.31   0.000     .1647434    .2131132
+------------------------------------------------------------------------------
+Note: dy/dx for factor levels is the discrete change from the base level.
+
+ ( 1)  1.hpv_ever#1.nhw = 0
+
+       F(  1,    24) =    0.00
+            Prob > F =    0.9508
+
+Average marginal effects                                Number of obs = 31,139
+Model VCE: Robust
+
+Expression: Linear prediction, predict()
+dy/dx wrt:  1.hpv_ever
+
+------------------------------------------------------------------------------
+             |            Delta-method
+             |      dy/dx   std. err.      z    P>|z|     [95% conf. interval]
+-------------+----------------------------------------------------------------
+0.hpv_ever   |  (base outcome)
+-------------+----------------------------------------------------------------
+1.hpv_ever   |
+     college |
+          0  |   .2607912   .0319263     8.17   0.000     .1982168    .3233655
+          1  |   .1550855   .0128852    12.04   0.000     .1298309    .1803401
+------------------------------------------------------------------------------
+Note: dy/dx for factor levels is the discrete change from the base level.
+
+ ( 1)  1.hpv_ever#1.college = 0
+
+       F(  1,    24) =   17.05
+            Prob > F =    0.0004
+
+Average marginal effects                                Number of obs = 31,139
+Model VCE: Robust
+
+Expression: Linear prediction, predict()
+dy/dx wrt:  1.hpv_ever
+
+------------------------------------------------------------------------------
+             |            Delta-method
+             |      dy/dx   std. err.      z    P>|z|     [95% conf. interval]
+-------------+----------------------------------------------------------------
+0.hpv_ever   |  (base outcome)
+-------------+----------------------------------------------------------------
+1.hpv_ever   |
+ highinc_50k |
+          0  |   .2329571   .0322558     7.22   0.000     .1697369    .2961773
+          1  |   .1238699   .0146908     8.43   0.000     .0950764    .1526634
+------------------------------------------------------------------------------
+Note: dy/dx for factor levels is the discrete change from the base level.
+
+ ( 1)  1.hpv_ever#1.highinc_50k = 0
+
+       F(  1,    24) =    6.95
+            Prob > F =    0.0145
+
+Average marginal effects                                Number of obs = 31,139
+Model VCE: Robust
+
+Expression: Linear prediction, predict()
+dy/dx wrt:  1.hpv_ever
+
+------------------------------------------------------------------------------
+             |            Delta-method
+             |      dy/dx   std. err.      z    P>|z|     [95% conf. interval]
+-------------+----------------------------------------------------------------
+0.hpv_ever   |  (base outcome)
+-------------+----------------------------------------------------------------
+1.hpv_ever   |
+     married |
+          0  |   .1821586   .0204439     8.91   0.000     .1420893    .2222279
+          1  |   .1953121   .0193105    10.11   0.000     .1574641      .23316
+------------------------------------------------------------------------------
+Note: dy/dx for factor levels is the discrete change from the base level.
+
+ ( 1)  1.hpv_ever#1.married = 0
+
+       F(  1,    24) =    0.53
+            Prob > F =    0.4733
+
+Average marginal effects                                Number of obs = 31,139
+Model VCE: Robust
+
+Expression: Linear prediction, predict()
+dy/dx wrt:  1.hpv_ever
+
+------------------------------------------------------------------------------
+             |            Delta-method
+             |      dy/dx   std. err.      z    P>|z|     [95% conf. interval]
+-------------+----------------------------------------------------------------
+0.hpv_ever   |  (base outcome)
+-------------+----------------------------------------------------------------
+1.hpv_ever   |
+     insured |
+         No  |   .1909005   .0332639     5.74   0.000     .1257044    .2560966
+        Yes  |   .1876757   .0196399     9.56   0.000     .1491822    .2261691
+------------------------------------------------------------------------------
+Note: dy/dx for factor levels is the discrete change from the base level.
+
+ ( 1)  1.hpv_ever#1.insured = 0
+
+       F(  1,    24) =    0.01
+            Prob > F =    0.9320
+
+Average marginal effects                                Number of obs = 31,139
+Model VCE: Robust
+
+Expression: Linear prediction, predict()
+dy/dx wrt:  1.hpv_ever
+
+------------------------------------------------------------------------------
+             |            Delta-method
+             |      dy/dx   std. err.      z    P>|z|     [95% conf. interval]
+-------------+----------------------------------------------------------------
+0.hpv_ever   |  (base outcome)
+-------------+----------------------------------------------------------------
+1.hpv_ever   |
+    usualdoc |
+         No  |   .1808006   .0274819     6.58   0.000     .1269371    .2346641
+        Yes  |    .190374    .025608     7.43   0.000     .1401833    .2405647
+------------------------------------------------------------------------------
+Note: dy/dx for factor levels is the discrete change from the base level.
+
+ ( 1)  1.hpv_ever#1.usualdoc = 0
+
+       F(  1,    24) =    0.05
+            Prob > F =    0.8321
+
+Average marginal effects                                Number of obs = 31,139
+Model VCE: Robust
+
+Expression: Linear prediction, predict()
+dy/dx wrt:  1.hpv_ever
+
+------------------------------------------------------------------------------
+             |            Delta-method
+             |      dy/dx   std. err.      z    P>|z|     [95% conf. interval]
+-------------+----------------------------------------------------------------
+0.hpv_ever   |  (base outcome)
+-------------+----------------------------------------------------------------
+1.hpv_ever   |
+ costbarrier |
+         No  |    .187504   .0201116     9.32   0.000     .1480861     .226922
+        Yes  |   .1907236   .0180812    10.55   0.000     .1552851    .2261621
+------------------------------------------------------------------------------
+Note: dy/dx for factor levels is the discrete change from the base level.
+
+ ( 1)  1.hpv_ever#1.costbarrier = 0
+
+       F(  1,    24) =    0.02
+            Prob > F =    0.8812
+
+Average marginal effects                                Number of obs = 31,139
+Model VCE: Robust
+
+Expression: Linear prediction, predict()
+dy/dx wrt:  1.hpv_ever
+
+------------------------------------------------------------------------------
+             |            Delta-method
+             |      dy/dx   std. err.      z    P>|z|     [95% conf. interval]
+-------------+----------------------------------------------------------------
+0.hpv_ever   |  (base outcome)
+-------------+----------------------------------------------------------------
+1.hpv_ever   |
+ checkup_1yr |
+         No  |   .1607189   .0290236     5.54   0.000     .1038338     .217604
+        Yes  |   .1990299   .0271455     7.33   0.000     .1458257     .252234
+------------------------------------------------------------------------------
+Note: dy/dx for factor levels is the discrete change from the base level.
+
+ ( 1)  1.hpv_ever#1.checkup_1yr = 0
+
+       F(  1,    24) =    0.68
+            Prob > F =    0.4186
+
+Average marginal effects                                Number of obs = 31,139
+Model VCE: Robust
+
+Expression: Linear prediction, predict()
+dy/dx wrt:  1.hpv_complete
+
+---------------------------------------------------------------------------------
+                |            Delta-method
+                |      dy/dx   std. err.      z    P>|z|     [95% conf. interval]
+----------------+----------------------------------------------------------------
+0.hpv_complete  |  (base outcome)
+----------------+----------------------------------------------------------------
+1.hpv_complete  |
+            nhw |
+             0  |   .1576105   .0122044    12.91   0.000     .1336904    .1815306
+             1  |   .1548306   .0144978    10.68   0.000     .1264155    .1832457
+---------------------------------------------------------------------------------
+Note: dy/dx for factor levels is the discrete change from the base level.
+
+ ( 1)  1.hpv_complete#1.nhw = 0
+
+       F(  1,    24) =    0.02
+            Prob > F =    0.8980
+
+Average marginal effects                                Number of obs = 31,139
+Model VCE: Robust
+
+Expression: Linear prediction, predict()
+dy/dx wrt:  1.hpv_complete
+
+---------------------------------------------------------------------------------
+                |            Delta-method
+                |      dy/dx   std. err.      z    P>|z|     [95% conf. interval]
+----------------+----------------------------------------------------------------
+0.hpv_complete  |  (base outcome)
+----------------+----------------------------------------------------------------
+1.hpv_complete  |
+        college |
+             0  |   .2291321   .0336977     6.80   0.000     .1630859    .2951784
+             1  |   .1353097   .0104789    12.91   0.000     .1147713     .155848
+---------------------------------------------------------------------------------
+Note: dy/dx for factor levels is the discrete change from the base level.
+
+ ( 1)  1.hpv_complete#1.college = 0
+
+       F(  1,    24) =    5.72
+            Prob > F =    0.0250
+
+Average marginal effects                                Number of obs = 31,139
+Model VCE: Robust
+
+Expression: Linear prediction, predict()
+dy/dx wrt:  1.hpv_complete
+
+---------------------------------------------------------------------------------
+                |            Delta-method
+                |      dy/dx   std. err.      z    P>|z|     [95% conf. interval]
+----------------+----------------------------------------------------------------
+0.hpv_complete  |  (base outcome)
+----------------+----------------------------------------------------------------
+1.hpv_complete  |
+    highinc_50k |
+             0  |   .1847829   .0121874    15.16   0.000      .160896    .2086699
+             1  |   .1246836    .016235     7.68   0.000     .0928636    .1565036
+---------------------------------------------------------------------------------
+Note: dy/dx for factor levels is the discrete change from the base level.
+
+ ( 1)  1.hpv_complete#1.highinc_50k = 0
+
+       F(  1,    24) =    6.68
+            Prob > F =    0.0162
+
+Average marginal effects                                Number of obs = 31,139
+Model VCE: Robust
+
+Expression: Linear prediction, predict()
+dy/dx wrt:  1.hpv_complete
+
+---------------------------------------------------------------------------------
+                |            Delta-method
+                |      dy/dx   std. err.      z    P>|z|     [95% conf. interval]
+----------------+----------------------------------------------------------------
+0.hpv_complete  |  (base outcome)
+----------------+----------------------------------------------------------------
+1.hpv_complete  |
+        married |
+             0  |   .1447432   .0140663    10.29   0.000     .1171737    .1723128
+             1  |   .1720394   .0120294    14.30   0.000     .1484621    .1956166
+---------------------------------------------------------------------------------
+Note: dy/dx for factor levels is the discrete change from the base level.
+
+ ( 1)  1.hpv_complete#1.married = 0
+
+       F(  1,    24) =    1.74
+            Prob > F =    0.1998
+
+Average marginal effects                                Number of obs = 31,139
+Model VCE: Robust
+
+Expression: Linear prediction, predict()
+dy/dx wrt:  1.hpv_complete
+
+---------------------------------------------------------------------------------
+                |            Delta-method
+                |      dy/dx   std. err.      z    P>|z|     [95% conf. interval]
+----------------+----------------------------------------------------------------
+0.hpv_complete  |  (base outcome)
+----------------+----------------------------------------------------------------
+1.hpv_complete  |
+        insured |
+            No  |   .2264301    .067453     3.36   0.001     .0942247    .3586355
+           Yes  |   .1490063   .0076808    19.40   0.000     .1339522    .1640605
+---------------------------------------------------------------------------------
+Note: dy/dx for factor levels is the discrete change from the base level.
+
+ ( 1)  1.hpv_complete#1.insured = 0
+
+       F(  1,    24) =    1.24
+            Prob > F =    0.2763
+
+Average marginal effects                                Number of obs = 31,139
+Model VCE: Robust
+
+Expression: Linear prediction, predict()
+dy/dx wrt:  1.hpv_complete
+
+---------------------------------------------------------------------------------
+                |            Delta-method
+                |      dy/dx   std. err.      z    P>|z|     [95% conf. interval]
+----------------+----------------------------------------------------------------
+0.hpv_complete  |  (base outcome)
+----------------+----------------------------------------------------------------
+1.hpv_complete  |
+       usualdoc |
+            No  |   .1504476   .0474935     3.17   0.002     .0573621     .243533
+           Yes  |   .1574248   .0109341    14.40   0.000     .1359944    .1788552
+---------------------------------------------------------------------------------
+Note: dy/dx for factor levels is the discrete change from the base level.
+
+ ( 1)  1.hpv_complete#1.usualdoc = 0
+
+       F(  1,    24) =    0.02
+            Prob > F =    0.8992
+
+Average marginal effects                                Number of obs = 31,139
+Model VCE: Robust
+
+Expression: Linear prediction, predict()
+dy/dx wrt:  1.hpv_complete
+
+---------------------------------------------------------------------------------
+                |            Delta-method
+                |      dy/dx   std. err.      z    P>|z|     [95% conf. interval]
+----------------+----------------------------------------------------------------
+0.hpv_complete  |  (base outcome)
+----------------+----------------------------------------------------------------
+1.hpv_complete  |
+    costbarrier |
+            No  |   .1484384   .0100966    14.70   0.000     .1286494    .1682273
+           Yes  |   .1939067   .0251458     7.71   0.000     .1446219    .2431915
+---------------------------------------------------------------------------------
+Note: dy/dx for factor levels is the discrete change from the base level.
+
+ ( 1)  1.hpv_complete#1.costbarrier = 0
+
+       F(  1,    24) =    2.36
+            Prob > F =    0.1378
+
+Average marginal effects                                Number of obs = 31,139
+Model VCE: Robust
+
+Expression: Linear prediction, predict()
+dy/dx wrt:  1.hpv_complete
+
+---------------------------------------------------------------------------------
+                |            Delta-method
+                |      dy/dx   std. err.      z    P>|z|     [95% conf. interval]
+----------------+----------------------------------------------------------------
+0.hpv_complete  |  (base outcome)
+----------------+----------------------------------------------------------------
+1.hpv_complete  |
+    checkup_1yr |
+            No  |   .1932953   .0349633     5.53   0.000     .1247685     .261822
+           Yes  |   .1426319   .0134703    10.59   0.000     .1162305    .1690333
+---------------------------------------------------------------------------------
+Note: dy/dx for factor levels is the discrete change from the base level.
+
+ ( 1)  1.hpv_complete#1.checkup_1yr = 0
+
+       F(  1,    24) =    1.29
+            Prob > F =    0.2671
+
+Average marginal effects                                Number of obs = 52,320
+Model VCE: Robust
+
+Expression: Linear prediction, predict()
+dy/dx wrt:  1.hpv_ever
+
+------------------------------------------------------------------------------
+             |            Delta-method
+             |      dy/dx   std. err.      z    P>|z|     [95% conf. interval]
+-------------+----------------------------------------------------------------
+0.hpv_ever   |  (base outcome)
+-------------+----------------------------------------------------------------
+1.hpv_ever   |
+         nhw |
+          0  |   .0689145    .016148     4.27   0.000      .037265     .100564
+          1  |   .0891921   .0069013    12.92   0.000     .0756659    .1027184
+------------------------------------------------------------------------------
+Note: dy/dx for factor levels is the discrete change from the base level.
+
+ ( 1)  1.hpv_ever#1.nhw = 0
+
+       F(  1,    26) =    1.43
+            Prob > F =    0.2425
+
+Average marginal effects                                Number of obs = 52,320
+Model VCE: Robust
+
+Expression: Linear prediction, predict()
+dy/dx wrt:  1.hpv_ever
+
+------------------------------------------------------------------------------
+             |            Delta-method
+             |      dy/dx   std. err.      z    P>|z|     [95% conf. interval]
+-------------+----------------------------------------------------------------
+0.hpv_ever   |  (base outcome)
+-------------+----------------------------------------------------------------
+1.hpv_ever   |
+     college |
+          0  |   .1134888    .011821     9.60   0.000     .0903201    .1366575
+          1  |   .0655956   .0114569     5.73   0.000     .0431405    .0880507
+------------------------------------------------------------------------------
+Note: dy/dx for factor levels is the discrete change from the base level.
+
+ ( 1)  1.hpv_ever#1.college = 0
+
+       F(  1,    26) =    9.08
+            Prob > F =    0.0057
+
+Average marginal effects                                Number of obs = 52,320
+Model VCE: Robust
+
+Expression: Linear prediction, predict()
+dy/dx wrt:  1.hpv_ever
+
+------------------------------------------------------------------------------
+             |            Delta-method
+             |      dy/dx   std. err.      z    P>|z|     [95% conf. interval]
+-------------+----------------------------------------------------------------
+0.hpv_ever   |  (base outcome)
+-------------+----------------------------------------------------------------
+1.hpv_ever   |
+ highinc_50k |
+          0  |   .0964612   .0101856     9.47   0.000     .0764978    .1164246
+          1  |   .0540399   .0100626     5.37   0.000     .0343176    .0737621
+------------------------------------------------------------------------------
+Note: dy/dx for factor levels is the discrete change from the base level.
+
+ ( 1)  1.hpv_ever#1.highinc_50k = 0
+
+       F(  1,    26) =   19.90
+            Prob > F =    0.0001
+
+Average marginal effects                                Number of obs = 52,320
+Model VCE: Robust
+
+Expression: Linear prediction, predict()
+dy/dx wrt:  1.hpv_ever
+
+------------------------------------------------------------------------------
+             |            Delta-method
+             |      dy/dx   std. err.      z    P>|z|     [95% conf. interval]
+-------------+----------------------------------------------------------------
+0.hpv_ever   |  (base outcome)
+-------------+----------------------------------------------------------------
+1.hpv_ever   |
+     married |
+          0  |   .0954621   .0108129     8.83   0.000     .0742693    .1166549
+          1  |   .0593296   .0136284     4.35   0.000     .0326184    .0860408
+------------------------------------------------------------------------------
+Note: dy/dx for factor levels is the discrete change from the base level.
+
+ ( 1)  1.hpv_ever#1.married = 0
+
+       F(  1,    26) =    4.82
+            Prob > F =    0.0372
+
+Average marginal effects                                Number of obs = 52,320
+Model VCE: Robust
+
+Expression: Linear prediction, predict()
+dy/dx wrt:  1.hpv_ever
+
+------------------------------------------------------------------------------
+             |            Delta-method
+             |      dy/dx   std. err.      z    P>|z|     [95% conf. interval]
+-------------+----------------------------------------------------------------
+0.hpv_ever   |  (base outcome)
+-------------+----------------------------------------------------------------
+1.hpv_ever   |
+     insured |
+         No  |   .1046461   .0202106     5.18   0.000     .0650341    .1442582
+        Yes  |   .0750316   .0094638     7.93   0.000     .0564828    .0935803
+------------------------------------------------------------------------------
+Note: dy/dx for factor levels is the discrete change from the base level.
+
+ ( 1)  1.hpv_ever#1.insured = 0
+
+       F(  1,    26) =    2.09
+            Prob > F =    0.1604
+
+Average marginal effects                                Number of obs = 52,320
+Model VCE: Robust
+
+Expression: Linear prediction, predict()
+dy/dx wrt:  1.hpv_ever
+
+------------------------------------------------------------------------------
+             |            Delta-method
+             |      dy/dx   std. err.      z    P>|z|     [95% conf. interval]
+-------------+----------------------------------------------------------------
+0.hpv_ever   |  (base outcome)
+-------------+----------------------------------------------------------------
+1.hpv_ever   |
+    usualdoc |
+         No  |   .1099312   .0195717     5.62   0.000     .0715714     .148291
+        Yes  |   .0690951   .0103845     6.65   0.000     .0487419    .0894482
+------------------------------------------------------------------------------
+Note: dy/dx for factor levels is the discrete change from the base level.
+
+ ( 1)  1.hpv_ever#1.usualdoc = 0
+
+       F(  1,    26) =    3.37
+            Prob > F =    0.0781
+
+Average marginal effects                                Number of obs = 52,320
+Model VCE: Robust
+
+Expression: Linear prediction, predict()
+dy/dx wrt:  1.hpv_ever
+
+------------------------------------------------------------------------------
+             |            Delta-method
+             |      dy/dx   std. err.      z    P>|z|     [95% conf. interval]
+-------------+----------------------------------------------------------------
+0.hpv_ever   |  (base outcome)
+-------------+----------------------------------------------------------------
+1.hpv_ever   |
+ costbarrier |
+         No  |    .075848   .0094821     8.00   0.000     .0572634    .0944326
+        Yes  |   .0935561   .0145773     6.42   0.000      .064985    .1221271
+------------------------------------------------------------------------------
+Note: dy/dx for factor levels is the discrete change from the base level.
+
+ ( 1)  1.hpv_ever#1.costbarrier = 0
+
+       F(  1,    26) =    1.53
+            Prob > F =    0.2271
+
+Average marginal effects                                Number of obs = 52,320
+Model VCE: Robust
+
+Expression: Linear prediction, predict()
+dy/dx wrt:  1.hpv_ever
+
+------------------------------------------------------------------------------
+             |            Delta-method
+             |      dy/dx   std. err.      z    P>|z|     [95% conf. interval]
+-------------+----------------------------------------------------------------
+0.hpv_ever   |  (base outcome)
+-------------+----------------------------------------------------------------
+1.hpv_ever   |
+ checkup_1yr |
+         No  |   .1037319   .0159256     6.51   0.000     .0725183    .1349455
+        Yes  |   .0698829   .0084208     8.30   0.000     .0533783    .0863874
+------------------------------------------------------------------------------
+Note: dy/dx for factor levels is the discrete change from the base level.
+
+ ( 1)  1.hpv_ever#1.checkup_1yr = 0
+
+       F(  1,    26) =    5.28
+            Prob > F =    0.0299
+
+Average marginal effects                                Number of obs = 52,320
+Model VCE: Robust
+
+Expression: Linear prediction, predict()
+dy/dx wrt:  1.hpv_complete
+
+---------------------------------------------------------------------------------
+                |            Delta-method
+                |      dy/dx   std. err.      z    P>|z|     [95% conf. interval]
+----------------+----------------------------------------------------------------
+0.hpv_complete  |  (base outcome)
+----------------+----------------------------------------------------------------
+1.hpv_complete  |
+            nhw |
+             0  |   .0584513   .0132987     4.40   0.000     .0323862    .0845163
+             1  |   .0902238   .0115795     7.79   0.000     .0675284    .1129192
+---------------------------------------------------------------------------------
+Note: dy/dx for factor levels is the discrete change from the base level.
+
+ ( 1)  1.hpv_complete#1.nhw = 0
+
+       F(  1,    26) =    3.53
+            Prob > F =    0.0714
+
+Average marginal effects                                Number of obs = 52,320
+Model VCE: Robust
+
+Expression: Linear prediction, predict()
+dy/dx wrt:  1.hpv_complete
+
+---------------------------------------------------------------------------------
+                |            Delta-method
+                |      dy/dx   std. err.      z    P>|z|     [95% conf. interval]
+----------------+----------------------------------------------------------------
+0.hpv_complete  |  (base outcome)
+----------------+----------------------------------------------------------------
+1.hpv_complete  |
+        college |
+             0  |   .1080814   .0204506     5.28   0.000     .0679989    .1481638
+             1  |   .0703232   .0092758     7.58   0.000      .052143    .0885034
+---------------------------------------------------------------------------------
+Note: dy/dx for factor levels is the discrete change from the base level.
+
+ ( 1)  1.hpv_complete#1.college = 0
+
+       F(  1,    26) =    2.85
+            Prob > F =    0.1031
+
+Average marginal effects                                Number of obs = 52,320
+Model VCE: Robust
+
+Expression: Linear prediction, predict()
+dy/dx wrt:  1.hpv_complete
+
+---------------------------------------------------------------------------------
+                |            Delta-method
+                |      dy/dx   std. err.      z    P>|z|     [95% conf. interval]
+----------------+----------------------------------------------------------------
+0.hpv_complete  |  (base outcome)
+----------------+----------------------------------------------------------------
+1.hpv_complete  |
+    highinc_50k |
+             0  |   .0916848   .0104673     8.76   0.000     .0711693    .1122002
+             1  |   .0620454   .0088707     6.99   0.000     .0446591    .0794316
+---------------------------------------------------------------------------------
+Note: dy/dx for factor levels is the discrete change from the base level.
+
+ ( 1)  1.hpv_complete#1.highinc_50k = 0
+
+       F(  1,    26) =   11.24
+            Prob > F =    0.0025
+
+Average marginal effects                                Number of obs = 52,320
+Model VCE: Robust
+
+Expression: Linear prediction, predict()
+dy/dx wrt:  1.hpv_complete
+
+---------------------------------------------------------------------------------
+                |            Delta-method
+                |      dy/dx   std. err.      z    P>|z|     [95% conf. interval]
+----------------+----------------------------------------------------------------
+0.hpv_complete  |  (base outcome)
+----------------+----------------------------------------------------------------
+1.hpv_complete  |
+        married |
+             0  |   .0882763   .0157766     5.60   0.000     .0573547    .1191979
+             1  |    .064354   .0120633     5.33   0.000     .0407103    .0879978
+---------------------------------------------------------------------------------
+Note: dy/dx for factor levels is the discrete change from the base level.
+
+ ( 1)  1.hpv_complete#1.married = 0
+
+       F(  1,    26) =    1.10
+            Prob > F =    0.3039
+
+Average marginal effects                                Number of obs = 52,320
+Model VCE: Robust
+
+Expression: Linear prediction, predict()
+dy/dx wrt:  1.hpv_complete
+
+---------------------------------------------------------------------------------
+                |            Delta-method
+                |      dy/dx   std. err.      z    P>|z|     [95% conf. interval]
+----------------+----------------------------------------------------------------
+0.hpv_complete  |  (base outcome)
+----------------+----------------------------------------------------------------
+1.hpv_complete  |
+        insured |
+            No  |   .1287645   .0212885     6.05   0.000     .0870398    .1704891
+           Yes  |   .0717741   .0100848     7.12   0.000     .0520082    .0915399
+---------------------------------------------------------------------------------
+Note: dy/dx for factor levels is the discrete change from the base level.
+
+ ( 1)  1.hpv_complete#1.insured = 0
+
+       F(  1,    26) =    4.49
+            Prob > F =    0.0437
+
+Average marginal effects                                Number of obs = 52,320
+Model VCE: Robust
+
+Expression: Linear prediction, predict()
+dy/dx wrt:  1.hpv_complete
+
+---------------------------------------------------------------------------------
+                |            Delta-method
+                |      dy/dx   std. err.      z    P>|z|     [95% conf. interval]
+----------------+----------------------------------------------------------------
+0.hpv_complete  |  (base outcome)
+----------------+----------------------------------------------------------------
+1.hpv_complete  |
+       usualdoc |
+            No  |   .1288227   .0241118     5.34   0.000     .0815645     .176081
+           Yes  |   .0636608   .0125431     5.08   0.000     .0390768    .0882447
+---------------------------------------------------------------------------------
+Note: dy/dx for factor levels is the discrete change from the base level.
+
+ ( 1)  1.hpv_complete#1.usualdoc = 0
+
+       F(  1,    26) =    3.97
+            Prob > F =    0.0568
+
+Average marginal effects                                Number of obs = 52,320
+Model VCE: Robust
+
+Expression: Linear prediction, predict()
+dy/dx wrt:  1.hpv_complete
+
+---------------------------------------------------------------------------------
+                |            Delta-method
+                |      dy/dx   std. err.      z    P>|z|     [95% conf. interval]
+----------------+----------------------------------------------------------------
+0.hpv_complete  |  (base outcome)
+----------------+----------------------------------------------------------------
+1.hpv_complete  |
+    costbarrier |
+            No  |   .0733132    .008841     8.29   0.000     .0559851    .0906414
+           Yes  |   .1010528   .0197851     5.11   0.000     .0622746    .1398309
+---------------------------------------------------------------------------------
+Note: dy/dx for factor levels is the discrete change from the base level.
+
+ ( 1)  1.hpv_complete#1.costbarrier = 0
+
+       F(  1,    26) =    1.84
+            Prob > F =    0.1871
+
+Average marginal effects                                Number of obs = 52,320
+Model VCE: Robust
+
+Expression: Linear prediction, predict()
+dy/dx wrt:  1.hpv_complete
+
+---------------------------------------------------------------------------------
+                |            Delta-method
+                |      dy/dx   std. err.      z    P>|z|     [95% conf. interval]
+----------------+----------------------------------------------------------------
+0.hpv_complete  |  (base outcome)
+----------------+----------------------------------------------------------------
+1.hpv_complete  |
+    checkup_1yr |
+            No  |   .1122005   .0133787     8.39   0.000     .0859787    .1384223
+           Yes  |   .0655278   .0088323     7.42   0.000      .048217    .0828387
+---------------------------------------------------------------------------------
+Note: dy/dx for factor levels is the discrete change from the base level.
+
+ ( 1)  1.hpv_complete#1.checkup_1yr = 0
+
+       F(  1,    26) =   13.66
+            Prob > F =    0.0010
+
+Average marginal effects                                Number of obs = 52,309
+Model VCE: Robust
+
+Expression: Linear prediction, predict()
+dy/dx wrt:  1.hpv_ever
+
+------------------------------------------------------------------------------
+             |            Delta-method
+             |      dy/dx   std. err.      z    P>|z|     [95% conf. interval]
+-------------+----------------------------------------------------------------
+0.hpv_ever   |  (base outcome)
+-------------+----------------------------------------------------------------
+1.hpv_ever   |
+         nhw |
+          0  |   .0721938   .0195929     3.68   0.000     .0337925    .1105951
+          1  |   .0830228   .0089652     9.26   0.000     .0654513    .1005943
+------------------------------------------------------------------------------
+Note: dy/dx for factor levels is the discrete change from the base level.
+
+ ( 1)  1.hpv_ever#1.nhw = 0
+
+       F(  1,    26) =    0.24
+            Prob > F =    0.6282
+
+Average marginal effects                                Number of obs = 52,309
+Model VCE: Robust
+
+Expression: Linear prediction, predict()
+dy/dx wrt:  1.hpv_ever
+
+------------------------------------------------------------------------------
+             |            Delta-method
+             |      dy/dx   std. err.      z    P>|z|     [95% conf. interval]
+-------------+----------------------------------------------------------------
+0.hpv_ever   |  (base outcome)
+-------------+----------------------------------------------------------------
+1.hpv_ever   |
+     college |
+          0  |   .1111767   .0131214     8.47   0.000     .0854592    .1368942
+          1  |   .0641179   .0118921     5.39   0.000     .0408098    .0874261
+------------------------------------------------------------------------------
+Note: dy/dx for factor levels is the discrete change from the base level.
+
+ ( 1)  1.hpv_ever#1.college = 0
+
+       F(  1,    26) =    9.99
+            Prob > F =    0.0040
+
+Average marginal effects                                Number of obs = 52,309
+Model VCE: Robust
+
+Expression: Linear prediction, predict()
+dy/dx wrt:  1.hpv_ever
+
+------------------------------------------------------------------------------
+             |            Delta-method
+             |      dy/dx   std. err.      z    P>|z|     [95% conf. interval]
+-------------+----------------------------------------------------------------
+0.hpv_ever   |  (base outcome)
+-------------+----------------------------------------------------------------
+1.hpv_ever   |
+ highinc_50k |
+          0  |   .0971926   .0119511     8.13   0.000     .0737688    .1206164
+          1  |   .0485881   .0111086     4.37   0.000     .0268157    .0703606
+------------------------------------------------------------------------------
+Note: dy/dx for factor levels is the discrete change from the base level.
+
+ ( 1)  1.hpv_ever#1.highinc_50k = 0
+
+       F(  1,    26) =   18.26
+            Prob > F =    0.0002
+
+Average marginal effects                                Number of obs = 52,309
+Model VCE: Robust
+
+Expression: Linear prediction, predict()
+dy/dx wrt:  1.hpv_ever
+
+------------------------------------------------------------------------------
+             |            Delta-method
+             |      dy/dx   std. err.      z    P>|z|     [95% conf. interval]
+-------------+----------------------------------------------------------------
+0.hpv_ever   |  (base outcome)
+-------------+----------------------------------------------------------------
+1.hpv_ever   |
+     married |
+          0  |   .0955489   .0132306     7.22   0.000     .0696174    .1214804
+          1  |   .0552782   .0132374     4.18   0.000     .0293334     .081223
+------------------------------------------------------------------------------
+Note: dy/dx for factor levels is the discrete change from the base level.
+
+ ( 1)  1.hpv_ever#1.married = 0
+
+       F(  1,    26) =    5.57
+            Prob > F =    0.0261
+
+Average marginal effects                                Number of obs = 52,309
+Model VCE: Robust
+
+Expression: Linear prediction, predict()
+dy/dx wrt:  1.hpv_ever
+
+------------------------------------------------------------------------------
+             |            Delta-method
+             |      dy/dx   std. err.      z    P>|z|     [95% conf. interval]
+-------------+----------------------------------------------------------------
+0.hpv_ever   |  (base outcome)
+-------------+----------------------------------------------------------------
+1.hpv_ever   |
+     insured |
+         No  |      .1058   .0225483     4.69   0.000     .0616061     .149994
+        Yes  |   .0727769   .0111416     6.53   0.000     .0509398     .094614
+------------------------------------------------------------------------------
+Note: dy/dx for factor levels is the discrete change from the base level.
+
+ ( 1)  1.hpv_ever#1.insured = 0
+
+       F(  1,    26) =    1.90
+            Prob > F =    0.1799
+
+Average marginal effects                                Number of obs = 52,309
+Model VCE: Robust
+
+Expression: Linear prediction, predict()
+dy/dx wrt:  1.hpv_ever
+
+------------------------------------------------------------------------------
+             |            Delta-method
+             |      dy/dx   std. err.      z    P>|z|     [95% conf. interval]
+-------------+----------------------------------------------------------------
+0.hpv_ever   |  (base outcome)
+-------------+----------------------------------------------------------------
+1.hpv_ever   |
+    usualdoc |
+         No  |   .1133432   .0220331     5.14   0.000     .0701591    .1565273
+        Yes  |   .0655792   .0110835     5.92   0.000     .0438559    .0873024
+------------------------------------------------------------------------------
+Note: dy/dx for factor levels is the discrete change from the base level.
+
+ ( 1)  1.hpv_ever#1.usualdoc = 0
+
+       F(  1,    26) =    3.96
+            Prob > F =    0.0571
+
+Average marginal effects                                Number of obs = 52,309
+Model VCE: Robust
+
+Expression: Linear prediction, predict()
+dy/dx wrt:  1.hpv_ever
+
+------------------------------------------------------------------------------
+             |            Delta-method
+             |      dy/dx   std. err.      z    P>|z|     [95% conf. interval]
+-------------+----------------------------------------------------------------
+0.hpv_ever   |  (base outcome)
+-------------+----------------------------------------------------------------
+1.hpv_ever   |
+ costbarrier |
+         No  |   .0713944   .0108251     6.60   0.000     .0501776    .0926112
+        Yes  |   .1018281     .01862     5.47   0.000     .0653336    .1383225
+------------------------------------------------------------------------------
+Note: dy/dx for factor levels is the discrete change from the base level.
+
+ ( 1)  1.hpv_ever#1.costbarrier = 0
+
+       F(  1,    26) =    2.64
+            Prob > F =    0.1160
+
+Average marginal effects                                Number of obs = 52,309
+Model VCE: Robust
+
+Expression: Linear prediction, predict()
+dy/dx wrt:  1.hpv_ever
+
+------------------------------------------------------------------------------
+             |            Delta-method
+             |      dy/dx   std. err.      z    P>|z|     [95% conf. interval]
+-------------+----------------------------------------------------------------
+0.hpv_ever   |  (base outcome)
+-------------+----------------------------------------------------------------
+1.hpv_ever   |
+ checkup_1yr |
+         No  |   .1070778   .0173115     6.19   0.000     .0731478    .1410078
+        Yes  |    .066099   .0106649     6.20   0.000      .045196    .0870019
+------------------------------------------------------------------------------
+Note: dy/dx for factor levels is the discrete change from the base level.
+
+ ( 1)  1.hpv_ever#1.checkup_1yr = 0
+
+       F(  1,    26) =    5.25
+            Prob > F =    0.0303
+
+Average marginal effects                                Number of obs = 52,309
+Model VCE: Robust
+
+Expression: Linear prediction, predict()
+dy/dx wrt:  1.hpv_complete
+
+---------------------------------------------------------------------------------
+                |            Delta-method
+                |      dy/dx   std. err.      z    P>|z|     [95% conf. interval]
+----------------+----------------------------------------------------------------
+0.hpv_complete  |  (base outcome)
+----------------+----------------------------------------------------------------
+1.hpv_complete  |
+            nhw |
+             0  |   .0612318   .0181351     3.38   0.001     .0256877    .0967759
+             1  |   .0857482    .012183     7.04   0.000     .0618699    .1096266
+---------------------------------------------------------------------------------
+Note: dy/dx for factor levels is the discrete change from the base level.
+
+ ( 1)  1.hpv_complete#1.nhw = 0
+
+       F(  1,    26) =    1.29
+            Prob > F =    0.2663
+
+Average marginal effects                                Number of obs = 52,309
+Model VCE: Robust
+
+Expression: Linear prediction, predict()
+dy/dx wrt:  1.hpv_complete
+
+---------------------------------------------------------------------------------
+                |            Delta-method
+                |      dy/dx   std. err.      z    P>|z|     [95% conf. interval]
+----------------+----------------------------------------------------------------
+0.hpv_complete  |  (base outcome)
+----------------+----------------------------------------------------------------
+1.hpv_complete  |
+        college |
+             0  |   .1077054   .0211078     5.10   0.000      .066335    .1490759
+             1  |   .0681538   .0097059     7.02   0.000     .0491306     .087177
+---------------------------------------------------------------------------------
+Note: dy/dx for factor levels is the discrete change from the base level.
+
+ ( 1)  1.hpv_complete#1.college = 0
+
+       F(  1,    26) =    3.69
+            Prob > F =    0.0659
+
+Average marginal effects                                Number of obs = 52,309
+Model VCE: Robust
+
+Expression: Linear prediction, predict()
+dy/dx wrt:  1.hpv_complete
+
+---------------------------------------------------------------------------------
+                |            Delta-method
+                |      dy/dx   std. err.      z    P>|z|     [95% conf. interval]
+----------------+----------------------------------------------------------------
+0.hpv_complete  |  (base outcome)
+----------------+----------------------------------------------------------------
+1.hpv_complete  |
+    highinc_50k |
+             0  |     .09131   .0123914     7.37   0.000     .0670233    .1155968
+             1  |   .0585077   .0097196     6.02   0.000     .0394577    .0775577
+---------------------------------------------------------------------------------
+Note: dy/dx for factor levels is the discrete change from the base level.
+
+ ( 1)  1.hpv_complete#1.highinc_50k = 0
+
+       F(  1,    26) =   10.16
+            Prob > F =    0.0037
+
+Average marginal effects                                Number of obs = 52,309
+Model VCE: Robust
+
+Expression: Linear prediction, predict()
+dy/dx wrt:  1.hpv_complete
+
+---------------------------------------------------------------------------------
+                |            Delta-method
+                |      dy/dx   std. err.      z    P>|z|     [95% conf. interval]
+----------------+----------------------------------------------------------------
+0.hpv_complete  |  (base outcome)
+----------------+----------------------------------------------------------------
+1.hpv_complete  |
+        married |
+             0  |   .0898536   .0166087     5.41   0.000     .0573013     .122406
+             1  |   .0577338   .0142428     4.05   0.000     .0298185    .0856492
+---------------------------------------------------------------------------------
+Note: dy/dx for factor levels is the discrete change from the base level.
+
+ ( 1)  1.hpv_complete#1.married = 0
+
+       F(  1,    26) =    1.78
+            Prob > F =    0.1933
+
+Average marginal effects                                Number of obs = 52,309
+Model VCE: Robust
+
+Expression: Linear prediction, predict()
+dy/dx wrt:  1.hpv_complete
+
+---------------------------------------------------------------------------------
+                |            Delta-method
+                |      dy/dx   std. err.      z    P>|z|     [95% conf. interval]
+----------------+----------------------------------------------------------------
+0.hpv_complete  |  (base outcome)
+----------------+----------------------------------------------------------------
+1.hpv_complete  |
+        insured |
+            No  |   .1320942   .0248065     5.32   0.000     .0834743     .180714
+           Yes  |   .0692988   .0113889     6.08   0.000     .0469769    .0916207
+---------------------------------------------------------------------------------
+Note: dy/dx for factor levels is the discrete change from the base level.
+
+ ( 1)  1.hpv_complete#1.insured = 0
+
+       F(  1,    26) =    4.35
+            Prob > F =    0.0471
+
+Average marginal effects                                Number of obs = 52,309
+Model VCE: Robust
+
+Expression: Linear prediction, predict()
+dy/dx wrt:  1.hpv_complete
+
+---------------------------------------------------------------------------------
+                |            Delta-method
+                |      dy/dx   std. err.      z    P>|z|     [95% conf. interval]
+----------------+----------------------------------------------------------------
+0.hpv_complete  |  (base outcome)
+----------------+----------------------------------------------------------------
+1.hpv_complete  |
+       usualdoc |
+            No  |   .1309997   .0256085     5.12   0.000      .080808    .1811913
+           Yes  |   .0606953   .0137398     4.42   0.000     .0337659    .0876248
+---------------------------------------------------------------------------------
+Note: dy/dx for factor levels is the discrete change from the base level.
+
+ ( 1)  1.hpv_complete#1.usualdoc = 0
+
+       F(  1,    26) =    4.25
+            Prob > F =    0.0495
+
+Average marginal effects                                Number of obs = 52,309
+Model VCE: Robust
+
+Expression: Linear prediction, predict()
+dy/dx wrt:  1.hpv_complete
+
+---------------------------------------------------------------------------------
+                |            Delta-method
+                |      dy/dx   std. err.      z    P>|z|     [95% conf. interval]
+----------------+----------------------------------------------------------------
+0.hpv_complete  |  (base outcome)
+----------------+----------------------------------------------------------------
+1.hpv_complete  |
+    costbarrier |
+            No  |   .0679906   .0094131     7.22   0.000     .0495413    .0864399
+           Yes  |   .1148129   .0192813     5.95   0.000     .0770222    .1526036
+---------------------------------------------------------------------------------
+Note: dy/dx for factor levels is the discrete change from the base level.
+
+ ( 1)  1.hpv_complete#1.costbarrier = 0
+
+       F(  1,    26) =    7.43
+            Prob > F =    0.0113
+
+Average marginal effects                                Number of obs = 52,309
+Model VCE: Robust
+
+Expression: Linear prediction, predict()
+dy/dx wrt:  1.hpv_complete
+
+---------------------------------------------------------------------------------
+                |            Delta-method
+                |      dy/dx   std. err.      z    P>|z|     [95% conf. interval]
+----------------+----------------------------------------------------------------
+0.hpv_complete  |  (base outcome)
+----------------+----------------------------------------------------------------
+1.hpv_complete  |
+    checkup_1yr |
+            No  |   .1180371     .01518     7.78   0.000     .0882848    .1477893
+           Yes  |   .0608069    .010468     5.81   0.000       .04029    .0813238
+---------------------------------------------------------------------------------
+Note: dy/dx for factor levels is the discrete change from the base level.
+
+ ( 1)  1.hpv_complete#1.checkup_1yr = 0
+
+       F(  1,    26) =   15.06
+            Prob > F =    0.0006
+
+. 
+. log close
+      name:  <unnamed>
+       log:  C:\Users\jsemprini\OneDrive - Des Moines University\6-Student-Research\Su26-Elective\i-Khushi\1-HPV-Cervix\c-results\regsub.log
+  log type:  text
+ closed on:  25 Sep 2026, 12:06:04
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------

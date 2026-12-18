@@ -1,0 +1,310 @@
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+      name:  <unnamed>
+       log:  C:\Users\jsemprini\OneDrive - Des Moines University\6-Student-Research\Su26-Elective\i-Khushi\1-HPV-Cervix\c-results\log_regage.log
+  log type:  text
+ opened on:  25 Sep 2026, 12:03:05
+
+. 
+. foreach y in $outcomes {
+  2.     foreach x in $tx {
+  3. 
+.         qui reghdfe `y' i.`x'##i.agecat_hpv i.($controls) [pw=wt_final], ///
+>             vce(cluster _state) ///
+>             absorb(_state  period2)
+  4. 
+.         * Treatment association within each age category
+.         margins agecat_hpv, dydx(`x')
+  5. 
+.         * Joint test that treatment association varies by age category
+.         testparm i.`x'#i.agecat_hpv
+  6.     }
+  7. }
+
+Average marginal effects                                Number of obs = 56,955
+Model VCE: Robust
+
+Expression: Linear prediction, predict()
+dy/dx wrt:  1.hpv_ever
+
+------------------------------------------------------------------------------
+             |            Delta-method
+             |      dy/dx   std. err.      z    P>|z|     [95% conf. interval]
+-------------+----------------------------------------------------------------
+0.hpv_ever   |  (base outcome)
+-------------+----------------------------------------------------------------
+1.hpv_ever   |
+  agecat_hpv |
+      18-26  |   .1085691    .019941     5.44   0.000     .0694854    .1476528
+      27-34  |   .0827043   .0113999     7.25   0.000     .0603608    .1050477
+      35-45  |   .0780994   .0096297     8.11   0.000     .0592255    .0969733
+      46-65  |   .0721088   .0099809     7.22   0.000     .0525466     .091671
+------------------------------------------------------------------------------
+Note: dy/dx for factor levels is the discrete change from the base level.
+
+ ( 1)  1.hpv_ever#2.agecat_hpv = 0
+ ( 2)  1.hpv_ever#3.agecat_hpv = 0
+ ( 3)  1.hpv_ever#4.agecat_hpv = 0
+
+       F(  3,    30) =    0.98
+            Prob > F =    0.4160
+
+Average marginal effects                                Number of obs = 56,955
+Model VCE: Robust
+
+Expression: Linear prediction, predict()
+dy/dx wrt:  1.hpv_complete
+
+---------------------------------------------------------------------------------
+                |            Delta-method
+                |      dy/dx   std. err.      z    P>|z|     [95% conf. interval]
+----------------+----------------------------------------------------------------
+0.hpv_complete  |  (base outcome)
+----------------+----------------------------------------------------------------
+1.hpv_complete  |
+     agecat_hpv |
+         18-26  |    .087333   .0180107     4.85   0.000     .0520326    .1226333
+         27-34  |   .0802728   .0146477     5.48   0.000     .0515637    .1089818
+         35-45  |    .071938   .0214822     3.35   0.001     .0298337    .1140423
+         46-65  |   .0990675   .0338048     2.93   0.003     .0328112    .1653237
+---------------------------------------------------------------------------------
+Note: dy/dx for factor levels is the discrete change from the base level.
+
+ ( 1)  1.hpv_complete#2.agecat_hpv = 0
+ ( 2)  1.hpv_complete#3.agecat_hpv = 0
+ ( 3)  1.hpv_complete#4.agecat_hpv = 0
+
+       F(  3,    30) =    0.61
+            Prob > F =    0.6159
+
+Average marginal effects                                Number of obs = 56,919
+Model VCE: Robust
+
+Expression: Linear prediction, predict()
+dy/dx wrt:  1.hpv_ever
+
+------------------------------------------------------------------------------
+             |            Delta-method
+             |      dy/dx   std. err.      z    P>|z|     [95% conf. interval]
+-------------+----------------------------------------------------------------
+0.hpv_ever   |  (base outcome)
+-------------+----------------------------------------------------------------
+1.hpv_ever   |
+  agecat_hpv |
+      18-26  |    .085551   .0145826     5.87   0.000     .0569697    .1141322
+      27-34  |   .0811001   .0088159     9.20   0.000     .0638213    .0983789
+      35-45  |   .0998136   .0137355     7.27   0.000     .0728926    .1267347
+      46-65  |   .0969272   .0260424     3.72   0.000     .0458851    .1479693
+------------------------------------------------------------------------------
+Note: dy/dx for factor levels is the discrete change from the base level.
+
+ ( 1)  1.hpv_ever#2.agecat_hpv = 0
+ ( 2)  1.hpv_ever#3.agecat_hpv = 0
+ ( 3)  1.hpv_ever#4.agecat_hpv = 0
+
+       F(  3,    30) =    0.64
+            Prob > F =    0.5982
+
+Average marginal effects                                Number of obs = 56,919
+Model VCE: Robust
+
+Expression: Linear prediction, predict()
+dy/dx wrt:  1.hpv_complete
+
+---------------------------------------------------------------------------------
+                |            Delta-method
+                |      dy/dx   std. err.      z    P>|z|     [95% conf. interval]
+----------------+----------------------------------------------------------------
+0.hpv_complete  |  (base outcome)
+----------------+----------------------------------------------------------------
+1.hpv_complete  |
+     agecat_hpv |
+         18-26  |   .0724241   .0188591     3.84   0.000      .035461    .1093873
+         27-34  |   .0813835   .0099833     8.15   0.000     .0618166    .1009504
+         35-45  |   .1130986   .0327383     3.45   0.001     .0489328    .1772645
+         46-65  |   .1407222   .0265178     5.31   0.000     .0887482    .1926961
+---------------------------------------------------------------------------------
+Note: dy/dx for factor levels is the discrete change from the base level.
+
+ ( 1)  1.hpv_complete#2.agecat_hpv = 0
+ ( 2)  1.hpv_complete#3.agecat_hpv = 0
+ ( 3)  1.hpv_complete#4.agecat_hpv = 0
+
+       F(  3,    30) =    2.12
+            Prob > F =    0.1191
+
+Average marginal effects                                Number of obs = 31,139
+Model VCE: Robust
+
+Expression: Linear prediction, predict()
+dy/dx wrt:  1.hpv_ever
+
+------------------------------------------------------------------------------
+             |            Delta-method
+             |      dy/dx   std. err.      z    P>|z|     [95% conf. interval]
+-------------+----------------------------------------------------------------
+0.hpv_ever   |  (base outcome)
+-------------+----------------------------------------------------------------
+1.hpv_ever   |
+  agecat_hpv |
+      18-26  |   .1625779   .0219313     7.41   0.000     .1195934    .2055624
+      27-34  |   .1699128   .0159427    10.66   0.000     .1386657    .2011599
+      35-45  |   .2425368   .0355452     6.82   0.000     .1728695     .312204
+      46-65  |   .2453649   .0400107     6.13   0.000     .1669453    .3237844
+------------------------------------------------------------------------------
+Note: dy/dx for factor levels is the discrete change from the base level.
+
+ ( 1)  1.hpv_ever#2.agecat_hpv = 0
+ ( 2)  1.hpv_ever#3.agecat_hpv = 0
+ ( 3)  1.hpv_ever#4.agecat_hpv = 0
+
+       F(  3,    24) =    2.41
+            Prob > F =    0.0922
+
+Average marginal effects                                Number of obs = 31,139
+Model VCE: Robust
+
+Expression: Linear prediction, predict()
+dy/dx wrt:  1.hpv_complete
+
+---------------------------------------------------------------------------------
+                |            Delta-method
+                |      dy/dx   std. err.      z    P>|z|     [95% conf. interval]
+----------------+----------------------------------------------------------------
+0.hpv_complete  |  (base outcome)
+----------------+----------------------------------------------------------------
+1.hpv_complete  |
+     agecat_hpv |
+         18-26  |   .1525106   .0173944     8.77   0.000     .1184182     .186603
+         27-34  |   .1362947   .0237103     5.75   0.000     .0898234     .182766
+         35-45  |   .2316286   .0372667     6.22   0.000     .1585872      .30467
+         46-65  |   .2856444   .0659545     4.33   0.000     .1563759     .414913
+---------------------------------------------------------------------------------
+Note: dy/dx for factor levels is the discrete change from the base level.
+
+ ( 1)  1.hpv_complete#2.agecat_hpv = 0
+ ( 2)  1.hpv_complete#3.agecat_hpv = 0
+ ( 3)  1.hpv_complete#4.agecat_hpv = 0
+
+       F(  3,    24) =    1.54
+            Prob > F =    0.2287
+
+Average marginal effects                                Number of obs = 52,320
+Model VCE: Robust
+
+Expression: Linear prediction, predict()
+dy/dx wrt:  1.hpv_ever
+
+------------------------------------------------------------------------------
+             |            Delta-method
+             |      dy/dx   std. err.      z    P>|z|     [95% conf. interval]
+-------------+----------------------------------------------------------------
+0.hpv_ever   |  (base outcome)
+-------------+----------------------------------------------------------------
+1.hpv_ever   |
+  agecat_hpv |
+      18-26  |   .0648378   .0142622     4.55   0.000     .0368844    .0927912
+      27-34  |   .0697431   .0104696     6.66   0.000      .049223    .0902631
+      35-45  |   .0918658   .0142253     6.46   0.000     .0639847    .1197469
+      46-65  |   .1120899   .0213929     5.24   0.000     .0701606    .1540192
+------------------------------------------------------------------------------
+Note: dy/dx for factor levels is the discrete change from the base level.
+
+ ( 1)  1.hpv_ever#2.agecat_hpv = 0
+ ( 2)  1.hpv_ever#3.agecat_hpv = 0
+ ( 3)  1.hpv_ever#4.agecat_hpv = 0
+
+       F(  3,    26) =    1.80
+            Prob > F =    0.1725
+
+Average marginal effects                                Number of obs = 52,320
+Model VCE: Robust
+
+Expression: Linear prediction, predict()
+dy/dx wrt:  1.hpv_complete
+
+---------------------------------------------------------------------------------
+                |            Delta-method
+                |      dy/dx   std. err.      z    P>|z|     [95% conf. interval]
+----------------+----------------------------------------------------------------
+0.hpv_complete  |  (base outcome)
+----------------+----------------------------------------------------------------
+1.hpv_complete  |
+     agecat_hpv |
+         18-26  |   .0712325   .0169526     4.20   0.000     .0380061    .1044589
+         27-34  |   .0675262   .0082792     8.16   0.000     .0512993    .0837532
+         35-45  |   .0956936   .0248724     3.85   0.000     .0469446    .1444427
+         46-65  |   .1498382   .0223055     6.72   0.000     .1061203    .1935561
+---------------------------------------------------------------------------------
+Note: dy/dx for factor levels is the discrete change from the base level.
+
+ ( 1)  1.hpv_complete#2.agecat_hpv = 0
+ ( 2)  1.hpv_complete#3.agecat_hpv = 0
+ ( 3)  1.hpv_complete#4.agecat_hpv = 0
+
+       F(  3,    26) =    5.92
+            Prob > F =    0.0032
+
+Average marginal effects                                Number of obs = 52,309
+Model VCE: Robust
+
+Expression: Linear prediction, predict()
+dy/dx wrt:  1.hpv_ever
+
+------------------------------------------------------------------------------
+             |            Delta-method
+             |      dy/dx   std. err.      z    P>|z|     [95% conf. interval]
+-------------+----------------------------------------------------------------
+0.hpv_ever   |  (base outcome)
+-------------+----------------------------------------------------------------
+1.hpv_ever   |
+  agecat_hpv |
+      18-26  |   .0698873   .0151766     4.60   0.000     .0401417    .0996329
+      27-34  |   .0691678     .01078     6.42   0.000     .0480394    .0902962
+      35-45  |   .0840183   .0185605     4.53   0.000     .0476403    .1203963
+      46-65  |   .1065462   .0257567     4.14   0.000      .056064    .1570284
+------------------------------------------------------------------------------
+Note: dy/dx for factor levels is the discrete change from the base level.
+
+ ( 1)  1.hpv_ever#2.agecat_hpv = 0
+ ( 2)  1.hpv_ever#3.agecat_hpv = 0
+ ( 3)  1.hpv_ever#4.agecat_hpv = 0
+
+       F(  3,    26) =    0.70
+            Prob > F =    0.5587
+
+Average marginal effects                                Number of obs = 52,309
+Model VCE: Robust
+
+Expression: Linear prediction, predict()
+dy/dx wrt:  1.hpv_complete
+
+---------------------------------------------------------------------------------
+                |            Delta-method
+                |      dy/dx   std. err.      z    P>|z|     [95% conf. interval]
+----------------+----------------------------------------------------------------
+0.hpv_complete  |  (base outcome)
+----------------+----------------------------------------------------------------
+1.hpv_complete  |
+     agecat_hpv |
+         18-26  |   .0698251   .0184633     3.78   0.000     .0336376    .1060125
+         27-34  |   .0722606   .0078633     9.19   0.000     .0568489    .0876724
+         35-45  |   .0872031   .0311041     2.80   0.005     .0262401    .1481661
+         46-65  |   .1389997   .0280072     4.96   0.000     .0841065    .1938929
+---------------------------------------------------------------------------------
+Note: dy/dx for factor levels is the discrete change from the base level.
+
+ ( 1)  1.hpv_complete#2.agecat_hpv = 0
+ ( 2)  1.hpv_complete#3.agecat_hpv = 0
+ ( 3)  1.hpv_complete#4.agecat_hpv = 0
+
+       F(  3,    26) =    2.77
+            Prob > F =    0.0618
+
+. 
+. 
+. log close
+      name:  <unnamed>
+       log:  C:\Users\jsemprini\OneDrive - Des Moines University\6-Student-Research\Su26-Elective\i-Khushi\1-HPV-Cervix\c-results\log_regage.log
+  log type:  text
+ closed on:  25 Sep 2026, 12:03:30
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------

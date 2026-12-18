@@ -1,0 +1,419 @@
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+      name:  <unnamed>
+       log:  C:\Users\jsemprini\OneDrive - Des Moines University\6-Student-Research\Su26-Elective\i-Khushi\1-HPV-Cervix\c-results\summary.log
+  log type:  text
+ opened on:  25 Sep 2026, 12:02:42
+
+. 
+.                 svyset psu_id [pw = wt_final], strata(strata_id) singleunit(centered)
+
+Sampling weights: wt_final
+             VCE: linearized
+     Single unit: centered
+        Strata 1: strata_id
+ Sampling unit 1: psu_id
+           FPC 1: <zero>
+
+. 
+.         sum hpv_ever hpv_complete cx_ever pap_3yr hpvt_5yr cx_concord cx_any3yr $controls 
+
+    Variable |        Obs        Mean    Std. dev.       Min        Max
+-------------+---------------------------------------------------------
+    hpv_ever |     56,955    .1999824    .3999903          0          1
+hpv_complete |     56,955    .1053814     .307047          0          1
+     cx_ever |     56,955    .8880871     .315262          0          1
+     pap_3yr |     56,919    .7846062    .4110989          0          1
+    hpvt_5yr |     31,139    .4627316    .4986171          0          1
+-------------+---------------------------------------------------------
+  cx_concord |     52,320    .8036506    .3972396          0          1
+   cx_any3yr |     52,309    .7969374    .4022826          0          1
+         nhw |     56,955    .6079361    .4882151          0          1
+     college |     56,955    .7337372    .4420072          0          1
+ highinc_50k |     56,955    .4727592    .4992618          0          1
+-------------+---------------------------------------------------------
+     married |     56,955    .5729436     .494655          0          1
+     insured |     56,955    .8585374    .3485011          0          1
+    usualdoc |     56,955    .8022123    .3983347          0          1
+ costbarrier |     56,955    .1752787    .3802087          0          1
+ checkup_1yr |     56,955    .7036432    .4566542          0          1
+
+. 
+.         foreach x in hpv_ever hpv_complete cx_ever pap_3yr hpvt_5yr cx_concord_joint cx_any3yr $controls{
+  2. svy, : mean `x'
+  3.         }
+(running mean on estimation sample)
+
+Survey: Mean estimation
+
+Number of strata =  1,697         Number of obs   =     56,955
+Number of PSUs   = 56,955         Population size = 29,409,016
+                                  Design df       =     55,258
+
+--------------------------------------------------------------
+             |             Linearized
+             |       Mean   std. err.     [95% conf. interval]
+-------------+------------------------------------------------
+    hpv_ever |   .2199068   .0043185      .2114426    .2283711
+--------------------------------------------------------------
+Note: Strata with single sampling unit centered at overall
+      mean.
+(running mean on estimation sample)
+
+Survey: Mean estimation
+
+Number of strata =  1,697         Number of obs   =     56,955
+Number of PSUs   = 56,955         Population size = 29,409,016
+                                  Design df       =     55,258
+
+--------------------------------------------------------------
+             |             Linearized
+             |       Mean   std. err.     [95% conf. interval]
+-------------+------------------------------------------------
+hpv_complete |    .110629   .0027827      .1051749    .1160832
+--------------------------------------------------------------
+Note: Strata with single sampling unit centered at overall
+      mean.
+(running mean on estimation sample)
+
+Survey: Mean estimation
+
+Number of strata =  1,697         Number of obs   =     56,955
+Number of PSUs   = 56,955         Population size = 29,409,016
+                                  Design df       =     55,258
+
+--------------------------------------------------------------
+             |             Linearized
+             |       Mean   std. err.     [95% conf. interval]
+-------------+------------------------------------------------
+     cx_ever |   .8541117   .0036943      .8468709    .8613525
+--------------------------------------------------------------
+Note: Strata with single sampling unit centered at overall
+      mean.
+(running mean on estimation sample)
+
+Survey: Mean estimation
+
+Number of strata =  1,697         Number of obs   =     56,919
+Number of PSUs   = 56,919         Population size = 29,393,890
+                                  Design df       =     55,222
+
+--------------------------------------------------------------
+             |             Linearized
+             |       Mean   std. err.     [95% conf. interval]
+-------------+------------------------------------------------
+     pap_3yr |   .7543073   .0042919      .7458952    .7627194
+--------------------------------------------------------------
+Note: Strata with single sampling unit centered at overall
+      mean.
+(running mean on estimation sample)
+
+Survey: Mean estimation
+
+Number of strata =  1,316         Number of obs   =     31,139
+Number of PSUs   = 31,139         Population size = 16,960,670
+                                  Design df       =     29,823
+
+--------------------------------------------------------------
+             |             Linearized
+             |       Mean   std. err.     [95% conf. interval]
+-------------+------------------------------------------------
+    hpvt_5yr |   .4493428   .0068908      .4358366     .462849
+--------------------------------------------------------------
+Note: Strata with single sampling unit centered at overall
+      mean.
+(running mean on estimation sample)
+
+Survey: Mean estimation
+
+Number of strata =  1,697             Number of obs   =     56,955
+Number of PSUs   = 56,955             Population size = 29,409,016
+                                      Design df       =     55,258
+
+------------------------------------------------------------------
+                 |             Linearized
+                 |       Mean   std. err.     [95% conf. interval]
+-----------------+------------------------------------------------
+cx_concord_joint |   .7658174   .0042365      .7575139     .774121
+------------------------------------------------------------------
+Note: Strata with single sampling unit centered at overall mean.
+(running mean on estimation sample)
+
+Survey: Mean estimation
+
+Number of strata =  1,450         Number of obs   =     52,309
+Number of PSUs   = 52,309         Population size = 21,460,377
+                                  Design df       =     50,859
+
+--------------------------------------------------------------
+             |             Linearized
+             |       Mean   std. err.     [95% conf. interval]
+-------------+------------------------------------------------
+   cx_any3yr |   .7727733   .0038263      .7652737    .7802728
+--------------------------------------------------------------
+Note: Strata with single sampling unit centered at overall
+      mean.
+(running mean on estimation sample)
+
+Survey: Mean estimation
+
+Number of strata =  1,697         Number of obs   =     56,955
+Number of PSUs   = 56,955         Population size = 29,409,016
+                                  Design df       =     55,258
+
+--------------------------------------------------------------
+             |             Linearized
+             |       Mean   std. err.     [95% conf. interval]
+-------------+------------------------------------------------
+         nhw |   .5046496   .0047866      .4952677    .5140314
+--------------------------------------------------------------
+Note: Strata with single sampling unit centered at overall
+      mean.
+(running mean on estimation sample)
+
+Survey: Mean estimation
+
+Number of strata =  1,697         Number of obs   =     56,955
+Number of PSUs   = 56,955         Population size = 29,409,016
+                                  Design df       =     55,258
+
+--------------------------------------------------------------
+             |             Linearized
+             |       Mean   std. err.     [95% conf. interval]
+-------------+------------------------------------------------
+     college |   .6424372   .0051313        .63238    .6524945
+--------------------------------------------------------------
+Note: Strata with single sampling unit centered at overall
+      mean.
+(running mean on estimation sample)
+
+Survey: Mean estimation
+
+Number of strata =  1,697         Number of obs   =     56,955
+Number of PSUs   = 56,955         Population size = 29,409,016
+                                  Design df       =     55,258
+
+--------------------------------------------------------------
+             |             Linearized
+             |       Mean   std. err.     [95% conf. interval]
+-------------+------------------------------------------------
+ highinc_50k |   .4127632   .0048349      .4032868    .4222396
+--------------------------------------------------------------
+Note: Strata with single sampling unit centered at overall
+      mean.
+(running mean on estimation sample)
+
+Survey: Mean estimation
+
+Number of strata =  1,697         Number of obs   =     56,955
+Number of PSUs   = 56,955         Population size = 29,409,016
+                                  Design df       =     55,258
+
+--------------------------------------------------------------
+             |             Linearized
+             |       Mean   std. err.     [95% conf. interval]
+-------------+------------------------------------------------
+     married |   .5574229     .00491      .5477992    .5670465
+--------------------------------------------------------------
+Note: Strata with single sampling unit centered at overall
+      mean.
+(running mean on estimation sample)
+
+Survey: Mean estimation
+
+Number of strata =  1,697         Number of obs   =     56,955
+Number of PSUs   = 56,955         Population size = 29,409,016
+                                  Design df       =     55,258
+
+--------------------------------------------------------------
+             |             Linearized
+             |       Mean   std. err.     [95% conf. interval]
+-------------+------------------------------------------------
+     insured |   .7963671   .0041654       .788203    .8045313
+--------------------------------------------------------------
+Note: Strata with single sampling unit centered at overall
+      mean.
+(running mean on estimation sample)
+
+Survey: Mean estimation
+
+Number of strata =  1,697         Number of obs   =     56,955
+Number of PSUs   = 56,955         Population size = 29,409,016
+                                  Design df       =     55,258
+
+--------------------------------------------------------------
+             |             Linearized
+             |       Mean   std. err.     [95% conf. interval]
+-------------+------------------------------------------------
+    usualdoc |   .7450888   .0046234       .736027    .7541507
+--------------------------------------------------------------
+Note: Strata with single sampling unit centered at overall
+      mean.
+(running mean on estimation sample)
+
+Survey: Mean estimation
+
+Number of strata =  1,697         Number of obs   =     56,955
+Number of PSUs   = 56,955         Population size = 29,409,016
+                                  Design df       =     55,258
+
+--------------------------------------------------------------
+             |             Linearized
+             |       Mean   std. err.     [95% conf. interval]
+-------------+------------------------------------------------
+ costbarrier |   .2108258   .0038243      .2033302    .2183215
+--------------------------------------------------------------
+Note: Strata with single sampling unit centered at overall
+      mean.
+(running mean on estimation sample)
+
+Survey: Mean estimation
+
+Number of strata =  1,697         Number of obs   =     56,955
+Number of PSUs   = 56,955         Population size = 29,409,016
+                                  Design df       =     55,258
+
+--------------------------------------------------------------
+             |             Linearized
+             |       Mean   std. err.     [95% conf. interval]
+-------------+------------------------------------------------
+ checkup_1yr |    .679089   .0047935      .6696937    .6884843
+--------------------------------------------------------------
+Note: Strata with single sampling unit centered at overall
+      mean.
+
+. 
+. tab agey
+
+     Age in |
+years (80 = |
+       80+) |      Freq.     Percent        Cum.
+------------+-----------------------------------
+         21 |      1,301        2.28        2.28
+         22 |      1,333        2.34        4.62
+         23 |      1,424        2.50        7.12
+         24 |      1,468        2.58        9.70
+         25 |      1,547        2.72       12.42
+         26 |      1,498        2.63       15.05
+         27 |      1,566        2.75       17.80
+         28 |      1,596        2.80       20.60
+         29 |      1,663        2.92       23.52
+         30 |      2,029        3.56       27.08
+         31 |      1,737        3.05       30.13
+         32 |      2,006        3.52       33.65
+         33 |      1,918        3.37       37.02
+         34 |      2,003        3.52       40.54
+         35 |      2,182        3.83       44.37
+         36 |      2,205        3.87       48.24
+         37 |      2,217        3.89       52.13
+         38 |      2,148        3.77       55.91
+         39 |      2,030        3.56       59.47
+         40 |      2,368        4.16       63.63
+         41 |      2,093        3.67       67.30
+         42 |      2,293        4.03       71.33
+         43 |      2,266        3.98       75.31
+         44 |      2,225        3.91       79.21
+         45 |      2,418        4.25       83.46
+         46 |      2,337        4.10       87.56
+         47 |      2,339        4.11       91.67
+         48 |      2,378        4.18       95.84
+         49 |      2,367        4.16      100.00
+------------+-----------------------------------
+      Total |     56,955      100.00
+
+. 
+. svy, : tabulate agey,  percent format(%5.1f)
+(running tabulate on estimation sample)
+
+Number of strata =  1,697                         Number of obs   =     56,955
+Number of PSUs   = 56,955                         Population size = 29,409,016
+                                                  Design df       =     55,258
+
+----------------------
+Age in    |
+years (80 |
+= 80+)    | percentage
+----------+-----------
+       21 |        3.8
+       22 |        3.4
+       23 |        3.7
+       24 |        4.1
+       25 |        3.0
+       26 |        2.9
+       27 |        2.9
+       28 |        3.2
+       29 |        3.6
+       30 |        4.2
+       31 |        3.4
+       32 |        4.2
+       33 |        3.8
+       34 |        4.2
+       35 |        3.3
+       36 |        3.4
+       37 |        3.1
+       38 |        3.5
+       39 |        3.3
+       40 |        3.8
+       41 |        3.8
+       42 |        3.5
+       43 |        3.6
+       44 |        3.4
+       45 |        3.0
+       46 |        3.0
+       47 |        2.9
+       48 |        2.9
+       49 |        3.2
+          | 
+    Total |      100.0
+----------------------
+Key: percentage = Cell percentage
+
+. 
+. tab period2
+
+   Two-year |
+     survey |
+     period |      Freq.     Percent        Cum.
+------------+-----------------------------------
+       2012 |      9,806       17.22       17.22
+    2013-14 |     11,852       20.81       38.03
+    2015-16 |      9,896       17.38       55.40
+    2017-18 |      6,788       11.92       67.32
+    2019-20 |      7,018       12.32       79.64
+    2021-22 |      6,183       10.86       90.50
+    2023-24 |      5,412        9.50      100.00
+------------+-----------------------------------
+      Total |     56,955      100.00
+
+. 
+. svy, : tabulate period2,  percent format(%5.1f)
+(running tabulate on estimation sample)
+
+Number of strata =  1,697                         Number of obs   =     56,955
+Number of PSUs   = 56,955                         Population size = 29,409,016
+                                                  Design df       =     55,258
+
+----------------------
+Two-year  |
+survey    |
+period    | percentage
+----------+-----------
+     2012 |       18.0
+  2013-14 |       15.6
+  2015-16 |       23.8
+  2017-18 |       12.5
+  2019-20 |       12.6
+  2021-22 |       12.2
+  2023-24 |        5.3
+          | 
+    Total |      100.0
+----------------------
+Key: percentage = Cell percentage
+
+. 
+.         
+. log close
+      name:  <unnamed>
+       log:  C:\Users\jsemprini\OneDrive - Des Moines University\6-Student-Research\Su26-Elective\i-Khushi\1-HPV-Cervix\c-results\summary.log
+  log type:  text
+ closed on:  25 Sep 2026, 12:02:45
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
