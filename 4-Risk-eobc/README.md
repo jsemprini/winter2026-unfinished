@@ -1,5 +1,11 @@
 # 4-Risk-eobc
 
+**[Final review and manuscript package](final/)** · [Author tasks and journal shortlist](final/To_Do.md)
+
+Retain 2001–2022. Confirm annual extracts and the registry session before release.
+
+## Earlier project materials
+
 [Tracked manuscript](revised/EarlyOnset_Tracked.docx) · [Clean manuscript](revised/EarlyOnset_Clean.docx) · [Verification and outstanding items](VERIFICATION.md)
 
 The September 28 full research draft supplies the text. The September 29 longer abstract supplies the five-group scope. The shorter abstract and the September 24 workbook contain subsets. The longer abstract and nitrate site definition support retaining the project-specific nitrate grouping separately.

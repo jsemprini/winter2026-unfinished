@@ -1,5 +1,11 @@
 # HPV vaccination and cervical cancer screening
 
+**[Final review and manuscript package](final/)** · [Author tasks and journal shortlist](final/To_Do.md)
+
+Complete participant reporting before submission. The saved estimates reconcile.
+
+## Earlier project materials
+
 This project examines five screening measures among 56,955 women aged 21–49 in the 2012–2024 Behavioral Risk Factor Surveillance System. It includes the original study materials, analysis logs and manuscript revisions. The estimates describe associations in participating states.
 
 ## Analysis

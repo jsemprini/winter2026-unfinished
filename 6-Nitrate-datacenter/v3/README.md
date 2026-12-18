@@ -24,6 +24,6 @@ No post-2019 monitoring, earlier SYR3 series, complete flow routing, gridded wea
 
 ## Review record
 
-The tracked manuscript compares the December audit’s clean Word file with v3. Rejecting text revisions recovers the baseline text. Accepting them yields the clean manuscript text. Layout and file metadata are outside this comparison. Earlier drafts remain in Drive. Complete author fields and confirm declarations before submission.
+The v3 tracked manuscript starts from `Iowa_DataCenters_Nitrate_Manuscript_CLEAN.docx` in the Drive directory e-revised-2026-12. Rejecting the changes reproduces its concatenated body and table text. Accepting them reproduces v3 Clean text. The earlier revised directory is a separate draft. [Baseline hashes](../final/Version_record.csv) · [Later audit](../final/). Layout and file metadata are outside this comparison. Earlier drafts remain in Drive. Complete author fields and confirm declarations before submission.
 
 [Analysis files and earlier verification](https://github.com/jsemprini/winter2026-unfinished/tree/main/6-Nitrate-datacenter)

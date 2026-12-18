@@ -16,7 +16,7 @@ The APC reconciliation does not extend to the Trends sheet. Of 20,196 workbook r
 
 ## Findings and interpretation
 
-Of 50 overall APCs, 36 are positive but only 26 intervals lie above zero. Three lie below and 21 include zero. Retained the audit’s correction to 26. The Midwest ranks highest in four groups. The South has the lowest alcohol and tobacco means. The Northeast does not rank lowest in every group. Reconciled displayed quartiles, removed percentages inconsistent with changes in mean rates and aligned both abstracts. Overlapping sites preclude assigning the trends to particular exposures.
+Of 50 overall APCs, 36 are positive but only 26 intervals lie above zero. Three lie below and 21 include zero. Retained the audit’s correction to 26. The Midwest ranks highest for all sites and each of the five reported groups, including the least negative HPV mean. The South has the lowest alcohol and tobacco means. The Northeast does not rank lowest in every group. Reconciled displayed quartiles, removed percentages inconsistent with changes in mean rates and aligned both abstracts. Overlapping sites preclude assigning the trends to particular exposures.
 
 ## Reference check
 
@@ -24,6 +24,6 @@ The colorectal registry article is Sung et al., Lancet Oncology 2025, volume 26,
 
 ## Review record
 
-The tracked manuscript compares the December audit’s clean Word file with v3. Rejecting text revisions recovers the baseline text. Accepting them yields the clean manuscript text. Layout and file metadata are outside this comparison. Earlier drafts remain in Drive. Complete author fields and confirm declarations before submission.
+The v3 tracked manuscript starts from `EO-Risk_Manuscript_Clean_2026-12.docx` in the Drive directory e-revised-2026-12. Rejecting the changes reproduces its concatenated body and table text. Accepting them reproduces v3 Clean text. The earlier revised directory is a separate draft. [Baseline hashes](../final/Version_record.csv) · [Later audit](../final/). Layout and file metadata are outside this comparison. Earlier drafts remain in Drive. Complete author fields and confirm declarations before submission.
 
 [Analysis files and earlier verification](https://github.com/jsemprini/winter2026-unfinished/tree/main/4-Risk-eobc)

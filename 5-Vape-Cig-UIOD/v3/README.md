@@ -24,6 +24,6 @@ The draft names multiple cause of death while source sheets refer to underlying 
 
 ## Review record
 
-The tracked manuscript compares the December audit’s clean Word file with v3. Rejecting text revisions recovers the baseline text. Accepting them yields the clean manuscript text. Layout and file metadata are outside this comparison. Earlier drafts remain in Drive. Complete author fields and confirm declarations before submission.
+The v3 tracked manuscript starts from `IL_MD_methods_results_Revised_Clean_2026-12.docx` in the Drive directory e-revised-2026-12. Rejecting the changes reproduces its concatenated body and table text. Accepting them reproduces v3 Clean text. The earlier revised directory is a separate draft. [Baseline hashes](../final/Version_record.csv) · [Later audit](../final/). Layout and file metadata are outside this comparison. Earlier drafts remain in Drive. Complete author fields and confirm declarations before submission.
 
 [Analysis files and earlier verification](https://github.com/jsemprini/winter2026-unfinished/tree/main/5-Vape-Cig-UIOD)

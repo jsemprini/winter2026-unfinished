@@ -10,7 +10,7 @@ Early and late cases sum to 10,408,289. The four sex-by-age counts and six site 
 
 ## Verification boundary
 
-The folder contained six Word files, without matching regression code, source data or logs. An older Drive alcohol setup script implements a different instrumental-variable analysis and was excluded. No regression was reconstructed. Confirm the exact final regression year (the tables end in 2022 and Figure 1 ends in 2021), median ties, tax responsiveness rule and the meaning of Cross in Table 4. Cross and Total have identical estimates in the source. The original supplemental selection table was unavailable. The figures retain their original legends and color assignments. Confirm byline asterisks and declarations.
+The folder contained six Word files, without matching regression code, source data or logs. An older Drive alcohol setup script implements a different instrumental-variable analysis and was excluded. No regression was reconstructed. Confirm the exact final regression year (the tables and Figure 1 end in 2022, while the consumption series ends in 2021), median ties, tax responsiveness rule and the meaning of Cross in Table 4. Cross and Total have identical estimates in the source. The original supplemental selection table was unavailable. Figure 2 was updated from plotting rates for v3. The final manuscript updates image descriptions. Confirm byline asterisks and declarations.
 
 ## Files and review
 

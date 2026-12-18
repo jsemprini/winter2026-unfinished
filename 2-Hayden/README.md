@@ -1,5 +1,11 @@
 # 2-Hayden
 
+**[Final review and manuscript package](final/)** · [Author tasks and journal shortlist](final/To_Do.md)
+
+Hold for the age 15–24 denominator decision. The aggregate case totals are verified.
+
+## Earlier project materials
+
 [Tracked manuscript](revised/Hayden_Tracked.docx) · [Clean manuscript](revised/Hayden_Clean.docx) · [Verification and outstanding items](VERIFICATION.md)
 
 The November 5 Revised_manuscript.docx is the latest full paper. The subsequent ASHEcon plan proposes other work and was kept separate. The November submission package is an archive. Its supplementary exposure labels should be read using the year mapping below.

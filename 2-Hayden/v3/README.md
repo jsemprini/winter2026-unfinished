@@ -20,10 +20,10 @@ The archived extraction script reads all six margins from pest0004, pest0514 and
 
 ## Population-field finding
 
-Confirmed for every retained older-group row. Count × 100,000 / v7 reproduces Rate within 0.000002. Using Pop differs by at least 12.82 per 100,000. The script computes max(Pop) before filtering and specifies exposure(Pop). Both fits use this weight. The opposite signs cannot be attributed to a single cause from the stored results. We documented the fields in Methods and Table 2 and retained the reported estimates. Confirm the intended denominator before release. Private reviewer suggestions remain in Drive.
+Confirmed for every retained 15–24 row. Count × 100,000 / v7 reproduces Rate within 0.000002. Using Pop differs by at least 12.82 per 100,000. The script computes max(Pop) before filtering and specifies exposure(Pop). Both fits use this weight. The opposite signs cannot be attributed to a single cause from the stored results. We documented the fields in Methods and Table 2 and retained the reported estimates. Confirm the intended denominator before release. Private reviewer suggestions remain in Drive.
 
 ## Review record
 
-The tracked manuscript compares the December audit’s clean Word file with v3. Rejecting text revisions recovers the baseline text. Accepting them yields the clean manuscript text. Layout and file metadata are outside this comparison. Earlier drafts remain in Drive. Complete author fields and confirm declarations before submission.
+The v3 tracked manuscript starts from `Revised_manuscript_CLEAN_2026-12-18.docx` in the Drive directory e-revised-2026-12. Rejecting the changes reproduces its concatenated body and table text. Accepting them reproduces v3 Clean text. The earlier revised directory is a separate draft. [Baseline hashes](../final/Version_record.csv) · [Later audit](../final/). Layout and file metadata are outside this comparison. Earlier drafts remain in Drive. Complete author fields and confirm declarations before submission.
 
 [Analysis files and earlier verification](https://github.com/jsemprini/winter2026-unfinished/tree/main/2-Hayden)
