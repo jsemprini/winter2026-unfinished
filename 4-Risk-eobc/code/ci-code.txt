@@ -1,0 +1,37 @@
+import pandas as pd
+import matplotlib.pyplot as plt
+import numpy as np
+
+d = df[(df["Sex"] == "Both") & (df["Site"] == "All Sites")].copy()
+
+d["APC"] = pd.to_numeric(d["APC"], errors="coerce")
+d["Lower"] = pd.to_numeric(d["Lower"], errors="coerce")
+d["Upper"] = pd.to_numeric(d["Upper"], errors="coerce")
+d["Sig"] = pd.to_numeric(d["Sig"], errors="coerce")
+d["Iowa"] = pd.to_numeric(d["Iowa"], errors="coerce")
+
+d = d.sort_values("APC", ascending=True)
+
+colors = ["red" if x == 1 else "gray" for x in d["Iowa"]]
+alphas = (0.1 + d["Sig"]).clip(upper=1)
+
+y = np.arange(len(d))
+
+plt.figure(figsize=(8, 10))
+
+bars = plt.barh(y, d["APC"], color=colors)
+
+for bar, a in zip(bars, alphas):
+    bar.set_alpha(a)
+
+# Add CI lines manually
+for i, (_, row) in enumerate(d.iterrows()):
+    plt.hlines(y=i, xmin=row["Lower"], xmax=row["Upper"], color="black", linewidth=1.2, zorder=3)
+    plt.vlines(x=row["Lower"], ymin=i-0.18, ymax=i+0.18, color="black", linewidth=1.2, zorder=3)
+    plt.vlines(x=row["Upper"], ymin=i-0.18, ymax=i+0.18, color="black", linewidth=1.2, zorder=3)
+
+plt.yticks(y, d["State"])
+plt.xlabel("Annual Percentage Change (2001-2022)")
+plt.ylabel("State")
+plt.tight_layout()
+plt.show()

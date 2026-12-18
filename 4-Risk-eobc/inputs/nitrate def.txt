@@ -1,0 +1,3 @@
+ {Site and Morphology.Site recode ICD-O-3/WHO 2008} = '    Esophagus','    Stomach','    Colon and Rectum','    Pancreas','    Ovary','    Urinary Bladder','    Kidney and Renal Pelvis','  Brain and Other Nervous System','    Thyroid','    Non-Hodgkin Lymphoma','  Leukemia'
+
+73.3
