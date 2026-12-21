@@ -1,0 +1,22 @@
+PSU	Primary Sampling Unit	82	
+Q1	How old are you?	13	{'05': 3195, '06': 3082, '04': 2968, '08': 2865, '07': 2785, '09': 2681, '10': 1490, '03': 1297, '11': 162, '': 85, '01': 46, '**': 11, '02': 8}
+Q2	What is your sex?	4	{'1': 10438, '2': 10082, '': 141, '*': 14}
+Q3	What grade are you in?	10	{'2': 3249, '1': 3235, '3': 3174, '5': 2809, '4': 2741, '6': 2674, '7': 2673, '': 97, '8': 16, '*': 7}
+Q7	Have you ever tried cigarette smoking, even one or two puffs?	4	{'2': 16666, '1': 3866, '': 136, '*': 7}
+Q13	During the past 30 days, on how many days did you smoke cigarettes?	9	{'1': 19404, '2': 402, '7': 244, '': 170, '3': 134, '5': 122, '4': 104, '6': 90, '*': 5}
+Q20	During the past 30 days, on how many days did you smoke cigars, cigarillos, or little cigars?	9	{'1': 19253, '2': 590, '': 211, '3': 194, '7': 164, '4': 124, '5': 77, '6': 57, '*': 5}
+Q24	During the past 30 days, on how many days did you use chewing tobacco, snuff, or dip?	9	{'1': 19671, '': 393, '2': 212, '7': 169, '3': 83, '4': 52, '5': 48, '6': 44, '*': 3}
+Q26	Have you ever used an e-cigarette, even once or twice?	4	{'2': 15987, '1': 4485, '': 198, '*': 5}
+Q31	During the past 30 days, on how many days did you use e-cigarettes?	9	{'1': 18752, '2': 672, '': 338, '3': 314, '7': 209, '4': 167, '5': 144, '6': 73, '*': 6}
+Q44	During the past 30 days, on how many days did you smoke tobacco in a hookah or waterpipe?	9	{'1': 19230, '': 618, '2': 381, '3': 137, '7': 122, '4': 107, '5': 48, '6': 29, '*': 3}
+Q48	During the past 30 days, on how many days did you use any tobacco product(s)?	9	{'1': 18215, '2': 646, '': 529, '7': 371, '3': 345, '5': 199, '4': 193, '6': 170, '*': 7}
+Q70	Out of every 10 students in your grade at school, how many do you think smoke cigarettes?	13	{'01': 4106, '02': 2822, '04': 2508, '03': 2350, '05': 1958, '06': 1797, '11': 1613, '07': 1024, '08': 800, '': 775, '09': 551, '10': 292, '**': 79}
+Q71	Out of every 10 students in your grade at school, how many do you think use e-cigarettes?	13	{'01': 5992, '02': 2577, '03': 2047, '04': 1834, '06': 1735, '05': 1499, '11': 1043, '07': 988, '': 951, '08': 875, '09': 699, '10': 405, '**': 30}
+Q72	Out of every 10 students in your grade at school, how many do you think smoke tobacco in a hookah or waterpipe?	13	{'01': 6917, '02': 2863, '03': 1997, '04': 1543, '06': 1439, '05': 1281, '11': 1187, '': 981, '07': 744, '08': 664, '09': 582, '10': 448, '**': 29}
+ECIGT	RECODE: The percentage of all students who reported they have tried cigarette smoking, even one or two puffs	3	{2.0: 16376, 1.0: 3866, nan: 433}
+EELCIGT	RECODE: The percentage of all students who reported they have used electronic cigarettes or e-cigarettes	3	{2.0: 15801, 1.0: 4485, nan: 389}
+CCIGT	RECODE: The percentage of all students who reported they smoked cigarettes on >= 1 of the past 30 days	3	{2.0: 19215, 1.0: 977, nan: 483}
+CELCIGT	RECODE: The percentage of all students who reported they used electronic cigarettes or E-cigarettes on = 1 of the past 30 days	3	{2.0: 18752, 1.0: 1514, nan: 409}
+STRATUM	Sampling stratum	16	
+FINWGT	Analysis Weight	3494	
+V_STRATUM	Stratum for Variance Estimation	16	
