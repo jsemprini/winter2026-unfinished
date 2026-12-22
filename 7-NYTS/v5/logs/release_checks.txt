@@ -1,0 +1,15 @@
+D1 All 25 baseline CSVs identical to the reference release.
+D2 vape 10 strict increases, endpoint ratio 12.91716286
+D3 vape weighted current reconstructed 5.197202408439744
+D4 vape narrow and expanded counts verified
+D2 smoke 6 strict increases, endpoint ratio 7.34534599
+D3 smoke weighted current reconstructed 1.39424307990103
+D4 smoke narrow and expanded counts verified
+D5 All 6 APC transformations and confidence limits relative to zero checked.
+D6 vape 22.104553 22.10 20.31
+D6 smoke 14.344634 14.34 8.31
+D7 Nine unique study identifiers present in the analysis.
+D8 Self-report closer to MTF in all 10 year-product cells.
+Analysis 10 pages verified
+Executive_Summary 2 pages verified
+Audit_Log 3 pages verified

@@ -1,0 +1,11 @@
+Verified 165 paired thresholds from exact-category frequency and outcome tables.
+Publication cells, suppressed, caution 360 0 9
+Four joint classifications sum to 100 for both grade benchmarks and tolerances.
+product  self_abs  peer_abs      ratio
+  smoke   0.22697 26.925713 118.631048
+   vape   2.19344 33.612953  15.324311
+Current users reporting zero perceived use vape 42
+Unpenalized completion IPW vape peer 39.91820461383173 own 5.051221196034658
+Current users reporting zero perceived use smoke 25
+Unpenalized completion IPW smoke peer 27.81009774066677 own 1.2494298503819836
+All six microdata slopes match independent annual sufficient-statistic solutions.

@@ -1,0 +1,11 @@
+21 December 2026. Targeted checks of the v2 suggestions and standards.
+Lee 2015 Pediatrics NYTS perceived peer tobacco 3.61 5.73 grade
+https://doi.org/10.1542/peds.2014-3202
+Yang Feng 2016 NYTS peer perception smoking urban rural HU4 tobacco communication grade
+https://communicationandhealth.ro/upload/number10/YANG-FENG.pdf
+Vaping of Cannabis Cannabidiol Liu peer e-cigarette use grade NYTS 2022
+https://doi.org/10.1001/jamanetworkopen.2023.29041
+PMC10427937, table 2 and notes (none/any)
+site:cdc.gov NCHS reliability proportions standards effective sample 30 absolute confidence width means
+https://wwwn.cdc.gov/nchs/NHANES/tutorials/ReliabilityOfEstimates.aspx
+Other searches and candidate lists are retained from v1. See Analysis.md for decisions.
