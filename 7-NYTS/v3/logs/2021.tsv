@@ -1,0 +1,47 @@
+LOCATION	Location	4	{'In a school building/classroom': 10737, 'At home (virtual learning)': 8738, '': 853, 'Some other place': 85}
+Q1	How old are you?	12	{'05': 3308, '04': 3204, '06': 3079, '07': 2872, '08': 2562, '09': 2504, '03': 1391, '10': 1208, '11': 178, '.N': 69, '01': 34, '02': 4}
+Q2	What is your sex?	4	{'01': 10368, '02': 9919, '.N': 121, '.Z': 5}
+Q3	What grade are you in?	10	{'01': 3371, '02': 3198, '03': 3194, '04': 3097, '06': 2595, '05': 2542, '07': 2281, '.N': 71, '08': 48, '.Z': 16}
+Q6	Have you ever used an e-cigarette, even once or twice?	4	{'02': 16547, '01': 3665, '.Z': 119, '.N': 82}
+Q9	During the past 30 days, on how many days did you use e-cigarettes?	34	{'.S': 16547, '00': 2154, '30': 336, '01': 286, '.Z': 151, '02': 138, '.N': 125, '20': 94, '03': 82, '05': 80, '15': 74, '10': 73, '04': 52, '25': 40, '28': 24, '07': 23, '06': 21, '29': 13, '12': 12, '08': 9, '27': 8, '24': 8, '14': 8, '09': 8, '21': 7, '13': 6, '23': 6, '16': 5, '19': 5, '17': 4, '26': 4, '11': 4, '18': 3, '22': 3}
+Q35	Have you ever smoked a cigarette, even one or two puffs?	4	{'02': 18397, '01': 1558, '.Z': 364, '.N': 94}
+Q38	During the past 30 days, on how many days did you smoke cigarettes?	26	{'.S': 18397, '00': 1225, '.Z': 375, '01': 109, '.N': 96, '30': 48, '02': 43, '03': 28, '05': 20, '15': 16, '04': 11, '20': 9, '10': 8, '12': 7, '07': 4, '14': 4, '09': 2, '25': 2, '06': 2, '29': 1, '08': 1, '24': 1, '17': 1, '28': 1, '11': 1, '23': 1}
+Q53	During the past 30 days, on how many days did you smoke cigars, cigarillos, or little cigars?	27	{'.S': 18890, '00': 671, '.Z': 453, '.N': 96, '01': 93, '02': 51, '30': 47, '03': 21, '05': 19, '04': 17, '10': 13, '15': 5, '09': 5, '08': 5, '20': 4, '12': 4, '25': 3, '22': 3, '07': 3, '06': 2, '29': 2, '14': 1, '28': 1, '16': 1, '13': 1, '26': 1, '24': 1}
+Q64	During the past 30 days, on how many days did you use chewing tobacco, snuff, or dip?	27	{'.S': 19125, '.Z': 568, '00': 454, '.N': 96, '01': 46, '30': 37, '02': 15, '03': 12, '20': 9, '10': 9, '06': 5, '05': 5, '25': 4, '15': 4, '12': 3, '17': 3, '04': 3, '13': 2, '07': 2, '29': 2, '27': 2, '23': 2, '16': 1, '09': 1, '11': 1, '08': 1, '21': 1}
+Q69	During the past 30 days, on how many days did you smoke tobacco in a hookah or waterpipe?	27	{'.S': 19149, '.Z': 609, '00': 378, '.N': 108, '01': 58, '30': 26, '02': 21, '03': 15, '04': 8, '05': 7, '15': 4, '06': 4, '07': 4, '08': 4, '10': 3, '21': 2, '20': 2, '25': 2, '27': 1, '16': 1, '24': 1, '29': 1, '09': 1, '19': 1, '12': 1, '28': 1, '18': 1}
+Q74	During the past 30 days, on how many days did you smoke roll-your-own cigarettes?	25	{'.S': 19283, '.Z': 637, '00': 270, '.N': 105, '01': 24, '30': 23, '02': 19, '03': 12, '10': 7, '05': 6, '12': 4, '20': 3, '15': 3, '04': 3, '24': 2, '07': 2, '23': 2, '09': 1, '08': 1, '13': 1, '29': 1, '25': 1, '06': 1, '26': 1, '18': 1}
+Q76	During the past 30 days, on how many days did you smoke pipes filled with tobacco?	22	{'.S': 19453, '.Z': 661, '00': 138, '.N': 95, '01': 19, '30': 12, '02': 10, '03': 4, '10': 3, '12': 2, '15': 2, '05': 2, '20': 2, '04': 2, '11': 1, '21': 1, '09': 1, '23': 1, '19': 1, '25': 1, '06': 1, '28': 1}
+Q78	During the past 30 days, on how many days did you use snus?	20	{'.S': 19406, '.Z': 675, '00': 164, '.N': 90, '01': 22, '30': 15, '03': 8, '15': 6, '02': 6, '05': 4, '04': 3, '09': 3, '21': 2, '07': 2, '10': 2, '12': 1, '20': 1, '28': 1, '26': 1, '13': 1}
+Q80	During the past 30 days, on how many days did you use dissolvable tobacco products?	20	{'.S': 19534, '.Z': 690, '.N': 91, '00': 59, '30': 7, '01': 7, '02': 6, '07': 4, '05': 2, '04': 2, '03': 2, '15': 1, '19': 1, '11': 1, '22': 1, '24': 1, '09': 1, '29': 1, '21': 1, '06': 1}
+Q82	During the past 30 days, on how many days did you smoke bidis?	23	{'.S': 19460, '.Z': 704, '.N': 91, '00': 85, '01': 20, '30': 9, '02': 7, '04': 6, '03': 5, '05': 3, '08': 3, '06': 3, '15': 3, '19': 2, '25': 2, '16': 2, '14': 2, '23': 1, '11': 1, '12': 1, '26': 1, '10': 1, '20': 1}
+Q85	During the past 30 days, on how many days did you use a “heated tobacco product”?	26	{'.S': 18218, '00': 1150, '.Z': 745, '.N': 163, '01': 41, '30': 23, '03': 11, '04': 9, '02': 9, '08': 7, '09': 7, '05': 6, '12': 4, '10': 3, '07': 3, '25': 2, '21': 2, '15': 2, '19': 1, '06': 1, '22': 1, '29': 1, '20': 1, '13': 1, '16': 1, '14': 1}
+Q88	During the past 30 days, on how many days did you use a “nicotine pouch”?	26	{'.S': 18773, '.Z': 782, '00': 591, '.N': 129, '01': 46, '30': 15, '03': 14, '02': 13, '04': 7, '07': 6, '10': 5, '20': 5, '05': 4, '08': 4, '25': 3, '11': 2, '09': 2, '23': 2, '15': 2, '21': 2, '27': 1, '12': 1, '18': 1, '17': 1, '06': 1, '26': 1}
+Q89	During the past 30 days, on how many days did you use any tobacco product(s)?	33	{'.S': 17871, '.Z': 784, '001': 535, '.N': 391, '030': 252, '002': 106, '003': 67, '005': 51, '010': 48, '004': 47, '015': 46, '025': 37, '020': 36, '007': 17, '008': 15, '028': 14, '006': 12, '029': 8, '012': 8, '014': 7, '018': 7, '013': 6, '021': 6, '022': 6, '009': 6, '024': 6, '023': 5, '019': 4, '027': 4, '011': 4, '016': 3, '017': 3, '026': 1}
+Q111	How much do you think people harm themselves when they smoke cigarettes some days but not every day?	6	{'004': 9256, '003': 8063, '002': 1432, '.Z': 989, '001': 411, '.N': 262}
+Q112	How much do you think people harm themselves when they smoke cigars, cigarillos, or little cigars, some days but not every day?	6	{'003': 8410, '004': 8087, '002': 2081, '.Z': 1018, '001': 488, '.N': 329}
+Q114	How much do you think people harm themselves when they use chewing tobacco, snuff, dip, snus, or dissolvable tobacco products, some days but not every day?	6	{'004': 9315, '003': 7286, '002': 1901, '.Z': 1069, '001': 467, '.N': 375}
+Q116	How much do you think people harm themselves when they use e-cigarettes some days but not every day?	6	{'004': 8045, '003': 7666, '002': 2655, '.Z': 1106, '001': 558, '.N': 383}
+Q118	How much do you think people harm themselves when they smoke tobacco in a hookah or waterpipe some days but not every day?	6	{'004': 8058, '003': 7916, '002': 2342, '.Z': 1135, '001': 519, '.N': 443}
+Q125	Out of every 10 students in your grade at school, how many do you think smoke cigarettes?	13	{'001': 5847, '002': 3522, '003': 2353, '004': 1907, '005': 1282, '.Z': 1246, '006': 1226, '011': 880, '007': 641, '008': 510, '.N': 418, '009': 397, '010': 184}
+Q126	Out of every 10 students in your grade at school, how many do you think use e-cigarettes?	13	{'001': 4553, '002': 2017, '006': 1912, '004': 1801, '005': 1660, '003': 1632, '.Z': 1253, '007': 1204, '011': 1181, '008': 1122, '009': 1073, '010': 546, '.N': 459}
+Q153A	Does anyone who lives with you now...?(Use e-cigarettes)	4	{'': 15838, '1': 1806, '.Z': 1696, '.N': 1073}
+Q153B	Does anyone who lives with you now...?(Smoke cigarettes)	4	{'': 14181, '1': 3463, '.Z': 1696, '.N': 1073}
+RACE_M	RECODE:  Race/Eth - mult grp	8	{1.0: 9232, 3.0: 5056, 2.0: 3280, 7.0: 1078, 4.0: 851, nan: 631, 5.0: 223, 6.0: 62}
+ECIGT	RECODE: The percentage of all students who reported they have tried cigarette smoking, even one or two puffs.	3	{2.0: 18397, 1.0: 1558, nan: 458}
+EELCIGT	RECODE: The percentage of all students who reported they have used electronic cigarettes or e-cigarettes.	3	{2.0: 16547, 1.0: 3665, nan: 201}
+CCIGT	RECODE: The percentage of all students who reported they smoked cigarettes on >= 1 of the past 30 days.	3	{2.0: 19622, nan: 471, 1.0: 320}
+CCIGAR	RECODE: The percentage of all students who reported they smoked cigars on >= 1 of the past 30 days.	3	{2.0: 19561, nan: 549, 1.0: 303}
+CSLT	RECODE: The percentage of all students who reported they used chewing tobacco, snuff, or dip on >= 1 of the past 30 days.	3	{2.0: 19579, nan: 664, 1.0: 170}
+CELCIGT	RECODE: The percentage of all students who reported they have used electronic cigarettes or e-cigarettes on >=1 of the past 30 days.	3	{2.0: 18701, 1.0: 1436, nan: 276}
+CHOOKAH	RECODE: The percentage of all students who reported they smoked tobacco in a hookah on >= 1 of the past 30 days.	3	{2.0: 19529, nan: 715, 1.0: 169}
+CROLLCIGTS	RECODE: The percentage of all students who reported smoked roll-your-own cigarettes during the past 30 days.	3	{2.0: 19553, nan: 742, 1.0: 118}
+CPIPE	RECODE: The percentage of all students who reported they smoked tobacco in a pipe (not hookah) during the past 30 days.	3	{2.0: 19591, nan: 756, 1.0: 66}
+CSNUS	RECODE: The percentage of all students who reported they used snus during the past 30 days.	3	{2.0: 19570, nan: 765, 1.0: 78}
+CDISSOLV	RECODE: The percentage of all students who reported they used dissolvable tobacco products such as Ariva, Stonewall, Camel orbs, Camel sticks, Marlboro sticks, or Camel strips during the past 30 days.	3	{2.0: 19593, nan: 781, 1.0: 39}
+CBIDIS	RECODE: The percentage of all students reported they smoked bidis during the past 30 days.	3	{2.0: 19545, nan: 795, 1.0: 73}
+CHTP	RECODE: The percentage of all students who reported they used heated tobacco products during the past 30 days.	3	{2.0: 19368, nan: 908, 1.0: 137}
+CPOUCH	RECODE: The percentage of all students who reported they used nicotine pouches during the past 30 days.	3	{2.0: 19363, nan: 912, 1.0: 138}
+PSU	Primary Sampling Unit	88	
+STRATUM	Sampling stratum	16	
+FINWGT	Analysis Weight	3199	
+V_STRATUM	Stratum for Variance Estimation	15	

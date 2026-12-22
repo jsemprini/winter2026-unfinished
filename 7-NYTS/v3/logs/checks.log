@@ -1,0 +1,22 @@
+Archive N 234260
+benchmarks  year product  mtf  nyts_self  nyts_peer
+ 2023    vape 11.8      9.300     46.878
+ 2023   smoke  2.1      1.861     30.540
+ 2024    vape 10.1      7.289     45.057
+ 2024   smoke  1.6      1.753     30.284
+selection  year product  peer_min  peer_max  poststrat_peer  full_current  matched_midpoint  sensitivity_tie_pct  sensitivity_equal_peer_pct
+ 2024    vape    38.638    44.955          41.414         5.927            23.120               21.612                      12.115
+ 2024   smoke    27.432    31.671          28.669         1.402            14.931                8.143                       4.244
+ 2025    vape    37.171    43.585          39.786         5.197            22.105               20.313                      11.305
+ 2025   smoke    26.198    30.923          27.487         1.394            14.345                8.309                       4.335
+classification  year product  tolerance_pp  above_pct  below_pct
+ 2025    vape            10     69.056      0.000
+ 2025   smoke             0     70.769     29.231
+ 2025   smoke             5     70.769      0.000
+ 2025   smoke            10     53.693      0.000
+audit  year product     n  current  raw_days_valid  paired_recoding_disagreements
+ 2024    vape 29347    5.927            4170                              0
+ 2024   smoke 29015    1.402            1846                              0
+ 2025    vape 23329    5.197            3351                              0
+ 2025   smoke 23133    1.394            1508                              0
+Verified all available paired means and Taylor gap SEs independently.

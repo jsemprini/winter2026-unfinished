@@ -1,0 +1,16 @@
+a734b45825960345d0b050bfb3d174957c16f754530e60a13f7ab1ec115c29d1 ['01_v1_numerical_audit_and_replication.py', '02_nyts_v2_microdata_pipeline.py', '03_nyts_v2_stata_replication.do', 'README_v2_Audit_and_Changelog.md', 'reconciled_9_study_inventory.csv', 'v1_audit_verification_summary.csv']
+2015 vape PASS 11 {'agaku_overest_gt0_pct': 64.32, 'agaku_overest_gt5_pct': 58.46, 'parklee_ge50_pct': 27.16}
+2016 vape PASS 11 {'agaku_overest_gt0_pct': 65.2, 'agaku_overest_gt5_pct': 60.94, 'parklee_ge50_pct': 28.72}
+2016 smoke PASS 11 {'agaku_overest_gt0_pct': 77.64, 'agaku_overest_gt5_pct': 73.78, 'parklee_ge50_pct': 28.43}
+2020 vape PASS 11 {'agaku_overest_gt0_pct': 76.66, 'agaku_overest_gt5_pct': 72.79, 'parklee_ge50_pct': 46.46}
+2020 smoke PASS 11 {'agaku_overest_gt0_pct': 73.21, 'agaku_overest_gt5_pct': 70.3, 'parklee_ge50_pct': 23.73}
+2021 vape PASS 11 {'agaku_overest_gt0_pct': 76.93, 'agaku_overest_gt5_pct': 74.79, 'parklee_ge50_pct': 39.91}
+2021 smoke PASS 11 {'agaku_overest_gt0_pct': 69.96, 'agaku_overest_gt5_pct': 69.96, 'parklee_ge50_pct': 20.42}
+2022 vape PASS 11 {'agaku_overest_gt0_pct': 79.37, 'agaku_overest_gt5_pct': 77.66, 'parklee_ge50_pct': 46.81}
+2022 smoke PASS 11 {'agaku_overest_gt0_pct': 72.03, 'agaku_overest_gt5_pct': 72.03, 'parklee_ge50_pct': 24.36}
+2023 vape PASS 11 {'agaku_overest_gt0_pct': 80.79, 'agaku_overest_gt5_pct': 76.61, 'parklee_ge50_pct': 47.3}
+2023 smoke PASS 11 {'agaku_overest_gt0_pct': 72.86, 'agaku_overest_gt5_pct': 72.86, 'parklee_ge50_pct': 26.88}
+2024 vape PASS 11 {'agaku_overest_gt0_pct': 80.79, 'agaku_overest_gt5_pct': 78.34, 'parklee_ge50_pct': 43.84}
+2024 smoke PASS 11 {'agaku_overest_gt0_pct': 71.83, 'agaku_overest_gt5_pct': 71.83, 'parklee_ge50_pct': 25.25}
+2025 vape PASS 11 {'agaku_overest_gt0_pct': 78.75, 'agaku_overest_gt5_pct': 76.41, 'parklee_ge50_pct': 41.63}
+2025 smoke PASS 11 {'agaku_overest_gt0_pct': 70.77, 'agaku_overest_gt5_pct': 70.77, 'parklee_ge50_pct': 23.7}

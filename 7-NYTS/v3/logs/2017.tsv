@@ -1,0 +1,32 @@
+Q1	How old are you?	13	{'07': 2704, '08': 2588, '09': 2525, '05': 2495, '06': 2479, '04': 2413, '10': 1361, '03': 1018, '11': 146, '': 93, '01': 36, '02': 12, '**': 2}
+Q2	What is your sex?	4	{'1': 8881, '2': 8815, '': 168, '*': 8}
+Q3	What grade are you in?	10	{'5': 2637, '4': 2583, '6': 2575, '2': 2565, '1': 2524, '3': 2473, '7': 2391, '': 95, '8': 25, '*': 4}
+Q7	Have you ever tried cigarette smoking, even one or two puffs?	4	{'2': 14634, '1': 3107, '': 126, '*': 5}
+Q11	During the past 30 days, on how many days did you smoke cigarettes?	9	{'1': 16612, '2': 466, '7': 180, '3': 169, '': 160, '5': 114, '4': 99, '6': 71, '*': 1}
+Q21	During the past 30 days, on how many days did you smoke cigars, cigarillos, or little cigars?	9	{'1': 16508, '2': 536, '': 242, '3': 198, '7': 152, '5': 92, '4': 91, '6': 51, '*': 2}
+Q26	During the past 30 days, on how many days did you use chewing tobacco, snuff, or dip?	9	{'1': 16795, '': 492, '2': 193, '7': 166, '3': 83, '4': 59, '5': 52, '6': 31, '*': 1}
+Q28	Have you ever used an e-cigarette, even once or twice?	4	{'2': 13896, '1': 3695, '': 279, '*': 2}
+Q31	During the past 30 days, on how many days did you use e-cigarettes?	9	{'1': 16210, '2': 595, '3': 251, '': 226, '7': 213, '5': 149, '4': 137, '6': 87, '*': 4}
+Q41	During the past 30 days, on how many days did you smoke tobacco in a hookah or waterpipe?	9	{'1': 16880, '': 397, '2': 243, '7': 110, '3': 93, '4': 71, '5': 44, '6': 30, '*': 4}
+Q48	During the past 30 days, on how many days did you use any tobacco product(s)?	9	{'1': 15741, '2': 563, '': 389, '3': 334, '7': 301, '5': 205, '4': 179, '6': 149, '*': 11}
+Q65	How much do you think people harm themselves when they smoke cigarettes some days but not every day?	6	{'4': 9783, '3': 5109, '': 1292, '2': 981, '1': 689, '*': 18}
+Q66	How much do you think people harm themselves when they use chewing tobacco, snuff, dip, or snus, some days but not every day?	6	{'4': 9598, '3': 5662, '2': 1262, '1': 767, '': 572, '*': 11}
+Q68	How much do you think people harm themselves when they use e-cigarettes some days but not every day?	6	{'3': 6199, '4': 4889, '2': 4485, '1': 1639, '': 638, '*': 22}
+Q70	How much do you think people harm themselves when they smoke tobacco in a hookah or waterpipe some days but not every day?	6	{'4': 8063, '3': 6020, '2': 2128, '1': 991, '': 650, '*': 20}
+RACE_M	RECODE: Race/Eth - mult grp	8	{1.0: 7532, 3.0: 4614, 2.0: 2983, 7.0: 901, nan: 788, 4.0: 728, 5.0: 230, 6.0: 96}
+ECIGT	RECODE: The percentage of all students who reported they have tried cigarette smoking, even one or two puffs	3	{2.0: 14433, 1.0: 3107, nan: 332}
+EELCIGT	RECODE: The percentage of all students who reported they have used electronic cigarettes or e-cigarettes	3	{2.0: 13754, 1.0: 3695, nan: 423}
+CCIGT	RECODE: The percentage of all students who reported they smoked cigarettes on >= 1 of the past 30 days	3	{2.0: 16461, 1.0: 973, nan: 438}
+CCIGAR	RECODE: The percentage of all students who reported they smoked cigars on >= 1 of the past 30 days	3	{2.0: 16439, 1.0: 977, nan: 456}
+CSLT	RECODE: The percentage of all students who reported they used chewing tobacco, snuff, or dip on >= 1 of the past 30 days	3	{2.0: 16795, nan: 567, 1.0: 510}
+CELCIGT	RECODE: The percentage of all students who reported they used electronic cigarettes or E-cigarettes on = 1 of the past 30 days	3	{2.0: 16210, 1.0: 1360, nan: 302}
+CHOOKAH	RECODE: The percentage of all students who reported they smoked tobacco in a hookah on = 1 of the past 30 days	3	{2.0: 16880, 1.0: 508, nan: 484}
+CROLLCIGTS	RECODE: The percentage of all students who reported smoked roll-your-own cigarettes on >= 1 of the past 30 days	3	{2.0: 16959, nan: 544, 1.0: 369}
+CPIPE	RECODE: The percentage of all students who reported they smoked tobacco in a pipe (not hookah) on >= 1 of the past 30 days	3	{2.0: 17191, nan: 544, 1.0: 137}
+CSNUS	RECODE: The percentage of all students who reported they used snus on >= 1 of the past 30 days	3	{2.0: 17079, nan: 544, 1.0: 249}
+CDISSOLV	RECODE: The percentage of all students who reported they used dissolvable tobacco products such as Ariva, Stonewall, Camel orbs, Camel sticks, Marlboro sticks, or Camel strips on >= 1 of the past 30 days	3	{2.0: 17223, nan: 544, 1.0: 105}
+CBIDIS	RECODE: The percentage of all students who reported they smoked bidis on >= 1 of the past 30 days	3	{2.0: 17223, nan: 544, 1.0: 105}
+PSU	Primary Sampling Unit	82	
+STRATUM	Sampling stratum	16	
+FINWGT	Analysis Weight	3111	
+V_STRATUM	Stratum for Variance Estimation	15	

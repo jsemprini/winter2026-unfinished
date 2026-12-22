@@ -1,0 +1,37 @@
+Supplemental discovery queries, 21 December 2026. Web results change with indexing. See Analysis.md for included sources and Europe PMC TSVs for structured search results.
+NYTS 2025 data download dataset FDA CDC zip
+"national youth tobacco survey" "perceived" peer prevalence e-cigarettes grades overestimation
+"NYTS" "peer" perceived prevalence smoking ten students social norms 2012 cigarettes
+"National Youth Tobacco Survey" "perceived peer" e-cigarette prevalence norms 2019 2020 2021 2022
+"NYTS" "overestimation" vaping peer prevalence trends 2023 2024
+"out of every 10" "NYTS" grade smoking cigarettes perceived Fulmer prevalence
+"NYTS" "perceived prevalence" e-cigarette peer norms youth 2017 2018
+"National Youth Tobacco Survey" "perceived" peer smoking prevalence Fulmer Portnoy youth descriptive norms
+"national youth tobacco survey" "students in your grade" e-cigarette prevalence -questionnaire -codebook site:pmc.ncbi.nlm.nih.gov
+"national youth tobacco survey" "peer use" descriptive norms e-cigarettes grade "10" perception -questionnaire site:pubmed.ncbi.nlm.nih.gov
+"National Youth Tobacco Survey" perceived peer smoking prevalence overestimate trends grade Agaku 2015 2016 2017 -questionnaire
+"Fulmer" "perceived" prevalence NYTS smoking youth social norms 2015 national tobacco
+"NYTS" "perceived" "students" "grade" smoking youth 2012 peer norms cigarettes 2013 nationally representative perception Fulmer smoking status
+"social media engagement" "peer" NYTS "out of every" cessation vaping peer norms Adoption methods 2023
+"perceived" "NYTS" "cigarettes" Agaku discordance 2015 2016 2015 only e-cigarettes actual estimates
+2025 NYTS MTF 2025 grade 8 10 12 nicotine vaping past 30 days prevalence 2025 monitoring future cigarette
+"Associations between public" e-cigarette social norms Agaku perceived overestimation AOR NYTS
+"Adoption of vaping cessation methods" "grade" perceived use NYTS 2021 norms peer
+"Social Media Engagement and Quit Intentions" NYTS 2021 2022 2023 perceived peer norms findings
+"Smoking-Related Beliefs" youth nonsmokers "grade" NYTS 2012 peer prevalence most Portnoy
+NYTS overestimation "descriptive norms" grade e-cigarettes youth Agaku 2021 "peer" other studies
+"2025" "nicotine vaping" "30-day" 8th 10th 12th 2025 MTF table 2025 30 day prevalence cigarettes 8th grade site:monitoringthefuture.org
+site:pubmed.ncbi.nlm.nih.gov NYTS "perceived" youth overestimate prevalence discordance cigarettes grade Agaku
+site:pubmed.ncbi.nlm.nih.gov "impact of survey setting" NYTS
+site:pubmed.ncbi.nlm.nih.gov "Adoption of Vaping Cessation" 2021 Methods
+site:pubmed.ncbi.nlm.nih.gov "smoking-related beliefs and susceptibility" youth national 2012
+"monitoring the future" nicotine vaping "2025" 30 days 12th 10th 8th "2025" percentages MTF nicotine prevalence 2025 2024 grade 12 
+PATH study adolescent "cotinine" underreporting self reported US cigarettes youth biomarkers PATH past 30-day concordance
+"survey setting effect" "perceived" 2021 "e-cigarette" NYTS students peer use grade
+"local flavored tobacco bans" "perceived" peer NYTS cigarettes school use
+"the influence of the social environment" youth smoking NYTS grade survey data
+"perceived" "grade" "peer" NYTS "adoption of vaping cessation methods" number mean 2021 e-cigarette use grade 0–10
+"NYTS" "perceptions of peer" "grade" 2021 2022 students e-cigarette use peers in grade
+NHANES adolescents cigarette smoking serum cotinine self-report discrepancy youth 12 17 sensitivity prevalence Caraballo 1990s
+"NYTS" "overestimating" students tobacco peer use youth grade 2022 2023 social norms vaping "Agaku" -site:bmj.com
+"NYTS" "perceived peer use" grades norms vaping adolescents tobacco grade social 2020 2022 2023 -Park-Lee

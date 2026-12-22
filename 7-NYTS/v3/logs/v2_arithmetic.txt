@@ -1,0 +1,13 @@
+--- Tipping Points ---
+Vaping: Paired mid=22.11% (sens<20.31%) | All-valid mid=22.46% (sens<23.15%)
+Smoking: Paired mid=14.35% (sens<8.30%) | All-valid mid=14.45% (sens<9.62%)
+
+--- 2022-2025 Log-Linear APC ---
+vape_peer: -2.93% / yr
+vape_self: -21.11% / yr
+cig_peer: -0.77% / yr
+cig_self: -7.43% / yr
+
+--- MTF vs NYTS Mean Absolute Error (pp) ---
+Vaping  MAE: Self=2.18 | Peer=33.62
+Smoking MAE: Self=0.24 | Peer=26.92
